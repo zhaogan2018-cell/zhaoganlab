@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "checked_at": "2026-11-30T01:48:43.246622+08:00",
+  "checked_at": "2026-11-30T17:50:44.578304+08:00",
   "sources": {
     "Nature": {
       "ok": true,
@@ -441,10 +441,10 @@
       "date": "2026-11-25",
       "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-03333-3",
-      "zh": "Just eight universities dominate Nobel and other top economics prizes",
-      "en": "Just eight universities dominate Nobel and other top economics prizes",
-      "summary_zh": "来源英文简讯：Economics is the outlier — top prizes in science, engineering and other social sciences",
-      "summary_en": "Publisher teaser: Economics is the outlier — top prizes in science, engineering and other social sciences",
+      "zh": "Just eight universities dominate economics Nobel and other top prizes in the field",
+      "en": "Just eight universities dominate economics Nobel and other top prizes in the field",
+      "summary_zh": "来源英文简讯：But economics is an outlier — top prizes in science, engineering",
+      "summary_en": "Publisher teaser: But economics is an outlier — top prizes in science, engineering",
       "rss_preview": true
     },
     {
