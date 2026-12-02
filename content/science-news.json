@@ -1,14 +1,14 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-02T01:23:05.624810+08:00",
+  "checked_at": "2026-12-03T06:42:57.251227+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 11
+      "matching_items": 31
     },
     "Science": {
       "ok": true,
-      "matching_items": 1
+      "matching_items": 8
     },
     "Cell": {
       "ok": true,
@@ -18,6 +18,236 @@
   "summary_mode": "rss_preview",
   "items": [
     {
+      "date": "2026-12-02",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/refugee-camps-bangladesh-one-five-adults-has-hepatitis-c",
+      "zh": "In refugee camps in Bangladesh, one in five adults has hepatitis C",
+      "en": "In refugee camps in Bangladesh, one in five adults has hepatitis C",
+      "summary_zh": "来源英文简讯：Aid groups have launched a major effort to find and treat Rohingya",
+      "summary_en": "Publisher teaser: Aid groups have launched a major effort to find and treat Rohingya",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/people-global-south-are-severely-underrepresented-clinical-trials",
+      "zh": "People from the Global South are severely underrepresented in clinical trials",
+      "en": "People from the Global South are severely underrepresented in clinical trials",
+      "summary_zh": "来源英文简讯：Analysis of more than 78,000 trials conducted over 24 years reveals extent of",
+      "summary_en": "Publisher teaser: Analysis of more than 78,000 trials conducted over 24 years reveals extent of",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/hhs-proposal-would-shift-ethical-oversight-some-human-studies-investigators",
+      "zh": "HHS proposal would shift ethical oversight of some human studies to investigators",
+      "en": "HHS proposal would shift ethical oversight of some human studies to investigators",
+      "summary_zh": "来源英文简讯：Under draft revisions to the Common Rule, researchers could sometimes decide whether",
+      "summary_en": "Publisher teaser: Under draft revisions to the Common Rule, researchers could sometimes decide whether",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/european-satellite-reveals-trove-giant-planets",
+      "zh": "European satellite reveals a trove of giant planets",
+      "en": "European satellite reveals a trove of giant planets",
+      "summary_zh": "来源英文简讯：Gaia’s latest data could yield thousands of distant worlds other techniques struggle to find",
+      "summary_en": "Publisher teaser: Gaia’s latest data could yield thousands of distant worlds other techniques struggle to find",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03931-1",
+      "zh": "Cracked: researchers solve the paradox of eggshells’ strength",
+      "en": "Cracked: researchers solve the paradox of eggshells’ strength",
+      "summary_zh": "来源英文简讯：A new study helps explain why eggs can resist external damage while being weak enough for",
+      "summary_en": "Publisher teaser: A new study helps explain why eggs can resist external damage while being weak enough for",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03929-9",
+      "zh": "Most detailed Milky Way map yet reveals hidden black holes and host of new planets",
+      "en": "Most detailed Milky Way map yet reveals hidden black holes and host of new planets",
+      "summary_zh": "来源英文简讯：Europe’s Gaia space observatory releases massive trove of data",
+      "summary_en": "Publisher teaser: Europe’s Gaia space observatory releases massive trove of data",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03917-z",
+      "zh": "‘We are very scared right now’ — super El Niño linked to mass animal die-offs",
+      "en": "‘We are very scared right now’ — super El Niño linked to mass animal die-offs",
+      "summary_zh": "来源英文简讯：The unseasonably warm waters in the Pacific Ocean have",
+      "summary_en": "Publisher teaser: The unseasonably warm waters in the Pacific Ocean have",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03916-0",
+      "zh": "The hack that super-tough tardigrades use to survive total dehydration",
+      "en": "The hack that super-tough tardigrades use to survive total dehydration",
+      "summary_zh": "来源英文简讯：Wee ‘water bears’ bounce back after years of desiccation by turning cells’ interiors into",
+      "summary_en": "Publisher teaser: Wee ‘water bears’ bounce back after years of desiccation by turning cells’ interiors into",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03903-5",
+      "zh": "‘Ghost’ ships revealed by microphone-toting seabirds",
+      "en": "‘Ghost’ ships revealed by microphone-toting seabirds",
+      "summary_zh": "来源英文简讯：Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
+      "summary_en": "Publisher teaser: Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03898-z",
+      "zh": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+      "en": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+      "summary_zh": "来源英文简讯：Study from OpenAI finds that scientists are using AI models to aid understanding, write",
+      "summary_en": "Publisher teaser: Study from OpenAI finds that scientists are using AI models to aid understanding, write",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03881-8",
+      "zh": "Preprints are surging: how will science deal with the deluge?",
+      "en": "Preprints are surging: how will science deal with the deluge?",
+      "summary_zh": "来源英文简讯：Some researchers argue that unreviewed manuscripts posted online are the future of science.",
+      "summary_en": "Publisher teaser: Some researchers argue that unreviewed manuscripts posted online are the future of science.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03868-5",
+      "zh": "How centuries of peatland drainage have heated Earth",
+      "en": "How centuries of peatland drainage have heated Earth",
+      "summary_zh": "来源英文简讯：The warming effect from carbon dioxide released by draining peatlands since 1800 outweighs the cooling effect",
+      "summary_en": "Publisher teaser: The warming effect from carbon dioxide released by draining peatlands since 1800 outweighs the cooling effect",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03686-9",
+      "zh": "Cooperation and conflict below ground",
+      "en": "Cooperation and conflict below ground",
+      "summary_zh": "来源英文简讯：Plants rely on microbes for nutrients such as nitrogen. Now it emerges that a fungus and a bacterium together",
+      "summary_en": "Publisher teaser: Plants rely on microbes for nutrients such as nitrogen. Now it emerges that a fungus and a bacterium together",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03685-w",
+      "zh": "Microbes remain stable in a changing Arctic",
+      "en": "Microbes remain stable in a changing Arctic",
+      "summary_zh": "来源英文简讯：Permafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences",
+      "summary_en": "Publisher teaser: Permafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03616-9",
+      "zh": "Inverted shock waves turn gas physics upside down",
+      "en": "Inverted shock waves turn gas physics upside down",
+      "summary_zh": "来源英文简讯：In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect",
+      "summary_en": "Publisher teaser: In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03615-w",
+      "zh": "How the brain makes sense of nerve signals from the gut",
+      "en": "How the brain makes sense of nerve signals from the gut",
+      "summary_zh": "来源英文简讯：Training mice to report nerve stimulation shows that a brain region both represents",
+      "summary_en": "Publisher teaser: Training mice to report nerve stimulation shows that a brain region both represents",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03614-x",
+      "zh": "How rainforest swallows savannah",
+      "en": "How rainforest swallows savannah",
+      "summary_zh": "来源英文简讯：In central Africa, rainforest has been found to advance into savannah as scattered thickets in which trees shield one another",
+      "summary_en": "Publisher teaser: In central Africa, rainforest has been found to advance into savannah as scattered thickets in which trees shield one another",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03613-y",
+      "zh": "Clinical trials happen where the resources are, not where the diseases are",
+      "en": "Clinical trials happen where the resources are, not where the diseases are",
+      "summary_zh": "来源英文简讯：Participation in clinical trials is biased towards high-income countries. This affects the",
+      "summary_en": "Publisher teaser: Participation in clinical trials is biased towards high-income countries. This affects the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03612-z",
+      "zh": "How eggshells both resist and enable fractures",
+      "en": "How eggshells both resist and enable fractures",
+      "summary_zh": "来源英文简讯：A biomechanical analysis of eggshells reveals how they have the strength and weakness needed to ensure that",
+      "summary_en": "Publisher teaser: A biomechanical analysis of eggshells reveals how they have the strength and weakness needed to ensure that",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03611-0",
+      "zh": "Chemical bonds essential to life formed abiotically in ancient celestial bodies",
+      "en": "Chemical bonds essential to life formed abiotically in ancient celestial bodies",
+      "summary_zh": "来源英文简讯：The discovery of simple compounds, known as phosphoesters, in samples collected from an",
+      "summary_en": "Publisher teaser: The discovery of simple compounds, known as phosphoesters, in samples collected from an",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03524-y",
+      "zh": "Second light",
+      "en": "Second light",
+      "summary_zh": "来源英文简讯：Another round?",
+      "summary_en": "Publisher teaser: Another round?",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03433-0",
+      "zh": "A molecular ‘Archimedes screw’ that facilitates the flow of electrons",
+      "en": "A molecular ‘Archimedes screw’ that facilitates the flow of electrons",
+      "summary_zh": "来源英文简讯：Rotation of a machine known as an Archimedes screw can cause fluid to flow;",
+      "summary_en": "Publisher teaser: Rotation of a machine known as an Archimedes screw can cause fluid to flow;",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03289-4",
+      "zh": "Ice-age France witnessed various population influxes",
+      "en": "Ice-age France witnessed various population influxes",
+      "summary_zh": "来源英文简讯：Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed",
+      "summary_en": "Publisher teaser: Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed",
+      "rss_preview": true
+    },
+    {
       "date": "2026-12-01",
       "source": "Science",
       "url": "https://www.science.org/content/article/new-sustainability-metric-measures-every-nation-s-bond-nature",
@@ -25,6 +255,56 @@
       "en": "A new sustainability metric measures every nation’s bond with nature",
       "summary_zh": "来源英文简讯：U.N. report highlights that both rich and poor countries can score well",
       "summary_en": "Publisher teaser: U.N. report highlights that both rich and poor countries can score well",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/gruesome-feeding-behavior-deep-sea-anglerfish-captured-first-time",
+      "zh": "Gruesome feeding behavior of deep-sea anglerfish captured for first time",
+      "en": "Gruesome feeding behavior of deep-sea anglerfish captured for first time",
+      "summary_zh": "来源英文简讯：One of the ocean’s most terrifying-looking predators has an appropriately frightening eating habit",
+      "summary_en": "Publisher teaser: One of the ocean’s most terrifying-looking predators has an appropriately frightening eating habit",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/does-ai-threaten-cryptography-here-s-what-you-need-know",
+      "zh": "Does AI threaten cryptography? Here’s what you need to know",
+      "en": "Does AI threaten cryptography? Here’s what you need to know",
+      "summary_zh": "来源英文简讯：Recent breakthroughs left current computer security untouched—but highlighted new threats",
+      "summary_en": "Publisher teaser: Recent breakthroughs left current computer security untouched—but highlighted new threats",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/critique-challenges-major-dark-proteome-survey-new-proteins",
+      "zh": "Critique challenges major ‘dark proteome’ survey for new proteins",
+      "en": "Critique challenges major ‘dark proteome’ survey for new proteins",
+      "summary_zh": "来源英文简讯：Preprint highlights debate about how to identify protein-coding sequences in overlooked sections of human genome",
+      "summary_en": "Publisher teaser: Preprint highlights debate about how to identify protein-coding sequences in overlooked sections of human genome",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/congress-passes-pro-development-bill-guts-cultural-heritage-protections",
+      "zh": "Congress passes pro-development bill that guts cultural heritage protections",
+      "en": "Congress passes pro-development bill that guts cultural heritage protections",
+      "summary_zh": "来源英文简讯：Legislation narrows requirements for archaeological and environmental reviews",
+      "summary_en": "Publisher teaser: Legislation narrows requirements for archaeological and environmental reviews",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03927-x",
+      "zh": "Daily briefing: All about Anthropic’s code-breaking algorithm",
+      "en": "Daily briefing: All about Anthropic’s code-breaking algorithm",
+      "summary_zh": "来源英文简讯：An Anthropic algorithm could, in principle, break advanced encryption systems — but the Internet is safe for",
+      "summary_en": "Publisher teaser: An Anthropic algorithm could, in principle, break advanced encryption systems — but the Internet is safe for",
       "rss_preview": true
     },
     {
