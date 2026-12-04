@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-04T09:59:07.403576+08:00",
+  "checked_at": "2026-12-05T01:55:47.820158+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 37
+      "matching_items": 41
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,56 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-04",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03959-3",
+      "zh": "Why AI alone can’t end language inequality in science",
+      "en": "Why AI alone can’t end language inequality in science",
+      "summary_zh": "来源英文简讯：Language support should be treated as shared scientific infrastructure, not a privilege available only to",
+      "summary_en": "Publisher teaser: Language support should be treated as shared scientific infrastructure, not a privilege available only to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03915-1",
+      "zh": "A rare runaway pulsar hurtles away from home",
+      "en": "A rare runaway pulsar hurtles away from home",
+      "summary_zh": "来源英文简讯：A supernova propelled the object at such a high speed that it escaped its stellar habitat",
+      "summary_en": "Publisher teaser: A supernova propelled the object at such a high speed that it escaped its stellar habitat",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03759-9",
+      "zh": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+      "en": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+      "summary_zh": "来源英文简讯：Sweet and savoury treats can help graduate students to feel",
+      "summary_en": "Publisher teaser: Sweet and savoury treats can help graduate students to feel",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03526-w",
+      "zh": "The suns of Jupiter",
+      "en": "The suns of Jupiter",
+      "summary_zh": "来源英文简讯：Gas pressure.",
+      "summary_en": "Publisher teaser: Gas pressure.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-02726-8",
+      "zh": "What the world’s biggest AI research conference reveals about the future of the field",
+      "en": "What the world’s biggest AI research conference reveals about the future of the field",
+      "summary_zh": "来源英文简讯：As NeurIPS grows, giants such as OpenAI and Anthropic are",
+      "summary_en": "Publisher teaser: As NeurIPS grows, giants such as OpenAI and Anthropic are",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-03",
       "source": "Science",
@@ -543,8 +593,8 @@
       "url": "https://www.nature.com/articles/d41586-026-03514-0",
       "zh": "Brain cells for hire: scientists are using computers that run on human neurons",
       "en": "Brain cells for hire: scientists are using computers that run on human neurons",
-      "summary_zh": "来源英文简讯：Commercial hardware are making it easier for scientists to work on",
-      "summary_en": "Publisher teaser: Commercial hardware are making it easier for scientists to work on",
+      "summary_zh": "来源英文简讯：Commercial hardware is making it easier for scientists to work on",
+      "summary_en": "Publisher teaser: Commercial hardware is making it easier for scientists to work on",
       "rss_preview": true
     }
   ]
