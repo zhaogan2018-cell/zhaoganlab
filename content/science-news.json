@@ -1,14 +1,14 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-03T06:42:57.251227+08:00",
+  "checked_at": "2026-12-04T09:59:07.403576+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 31
+      "matching_items": 37
     },
     "Science": {
       "ok": true,
-      "matching_items": 8
+      "matching_items": 10
     },
     "Cell": {
       "ok": true,
@@ -17,6 +17,136 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-03",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/researchers-baffled-u-s-rollout-ultraprocessed-food-definition",
+      "zh": "Researchers baffled by U.S. rollout of ultraprocessed food definition",
+      "en": "Researchers baffled by U.S. rollout of ultraprocessed food definition",
+      "summary_zh": "来源英文简讯：Kennedy says it is needed for better studies, but nutrition scientists disagree",
+      "summary_en": "Publisher teaser: Kennedy says it is needed for better studies, but nutrition scientists disagree",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone",
+      "zh": "Quantum computers made of superconducting qubits reach milestone",
+      "en": "Quantum computers made of superconducting qubits reach milestone",
+      "summary_zh": "来源英文简讯：But once-favored approach may still be overtaken by a fast-improving rival technology",
+      "summary_en": "Publisher teaser: But once-favored approach may still be overtaken by a fast-improving rival technology",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/paralyzing-how-trump-brought-chaos-and-uncertainty-top-research-school",
+      "zh": "‘Paralyzing’: How Trump brought chaos and uncertainty to a top research school",
+      "en": "‘Paralyzing’: How Trump brought chaos and uncertainty to a top research school",
+      "summary_zh": "来源英文简讯：Along with funding woes, researchers at Boston University face anxiety and self-censorship",
+      "summary_en": "Publisher teaser: Along with funding woes, researchers at Boston University face anxiety and self-censorship",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints",
+      "zh": "NIH wants to require grantees to post their papers as preprints",
+      "en": "NIH wants to require grantees to post their papers as preprints",
+      "summary_zh": "来源英文简讯：Proposed policy would speed dissemination of findings before they are peer reviewed",
+      "summary_en": "Publisher teaser: Proposed policy would speed dissemination of findings before they are peer reviewed",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/more-20-000-academic-journals-boast-fake-impact-factors",
+      "zh": "More than 20,000 academic journals boast dubious ‘impact factors’",
+      "en": "More than 20,000 academic journals boast dubious ‘impact factors’",
+      "summary_zh": "来源英文简讯：Investigation finds eight firms promising unproven metrics—and charging journals for the honor",
+      "summary_en": "Publisher teaser: Investigation finds eight firms promising unproven metrics—and charging journals for the honor",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way",
+      "zh": "Cephalopods grow big brains in a totally unexpected way",
+      "en": "Cephalopods grow big brains in a totally unexpected way",
+      "summary_zh": "来源英文简讯：Scientists solve a decades-old neuroscience puzzle with the help of tiny squids",
+      "summary_en": "Publisher teaser: Scientists solve a decades-old neuroscience puzzle with the help of tiny squids",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "zh": "Ancient islanders ferried wallabies across the open sea",
+      "en": "Ancient islanders ferried wallabies across the open sea",
+      "summary_zh": "来源英文简讯：Animals may have been packed onboard as a “living pantry” 42,000 years ago",
+      "summary_en": "Publisher teaser: Animals may have been packed onboard as a “living pantry” 42,000 years ago",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03971-7",
+      "zh": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
+      "en": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
+      "summary_zh": "来源英文简讯：Researchers have spent decades preparing for quantum threats. Now governments and tech",
+      "summary_en": "Publisher teaser: Researchers have spent decades preparing for quantum threats. Now governments and tech",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03969-1",
+      "zh": "NIH plans sweeping preprint mandate that could transform academic publishing",
+      "en": "NIH plans sweeping preprint mandate that could transform academic publishing",
+      "summary_zh": "来源英文简讯：US biomedical funder wants scientists to share manuscripts online as soon as they submit",
+      "summary_en": "Publisher teaser: US biomedical funder wants scientists to share manuscripts online as soon as they submit",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03902-6",
+      "zh": "A drug to help keep common breast tumours at bay",
+      "en": "A drug to help keep common breast tumours at bay",
+      "summary_zh": "来源英文简讯：The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of",
+      "summary_en": "Publisher teaser: The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03893-4",
+      "zh": "Jon Clardy obituary: virtuosic detective of natural molecules",
+      "en": "Jon Clardy obituary: virtuosic detective of natural molecules",
+      "summary_zh": "来源英文简讯：He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience",
+      "summary_en": "Publisher teaser: He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "zh": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "en": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "summary_zh": "来源英文简讯：The once-obscure system has been instrumental in validating proofs of groundbreaking maths",
+      "summary_en": "Publisher teaser: The once-obscure system has been instrumental in validating proofs of groundbreaking maths",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03794-6",
+      "zh": "Meet the moth with a magnificent moustache — November’s best science images",
+      "en": "Meet the moth with a magnificent moustache — November’s best science images",
+      "summary_zh": "来源英文简讯：The month’s sharpest science shots, selected by Nature’s photo team.",
+      "summary_en": "Publisher teaser: The month’s sharpest science shots, selected by Nature’s photo team.",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-02",
       "source": "Science",
@@ -313,8 +443,8 @@
       "url": "https://www.nature.com/articles/d41586-026-03913-3",
       "zh": "Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now",
       "en": "Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now",
-      "summary_zh": "来源英文简讯：The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far",
-      "summary_en": "Publisher teaser: The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far",
+      "summary_zh": "来源英文简讯：The breakthrough uncovers weaknesses in quantum cryptography, but exploiting them would",
+      "summary_en": "Publisher teaser: The breakthrough uncovers weaknesses in quantum cryptography, but exploiting them would",
       "rss_preview": true
     },
     {
