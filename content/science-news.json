@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-05T01:55:47.820158+08:00",
+  "checked_at": "2026-12-05T17:01:20.117496+08:00",
   "sources": {
     "Nature": {
       "ok": true,
@@ -19,12 +19,62 @@
   "items": [
     {
       "date": "2026-12-04",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
+      "zh": "A good shake makes bubbles unpoppable, engineers discover",
+      "en": "A good shake makes bubbles unpoppable, engineers discover",
+      "summary_zh": "来源英文简讯：Bubbles made of water and other liquids can last for days—even when poked and prodded",
+      "summary_en": "Publisher teaser: Bubbles made of water and other liquids can last for days—even when poked and prodded",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome",
+      "zh": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
+      "en": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
+      "summary_zh": "来源英文简讯：Move to create more coherent approach to European R&D should have gone",
+      "summary_en": "Publisher teaser: Move to create more coherent approach to European R&D should have gone",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03989-x",
+      "zh": "What’s going on with AI and Internet encryption?",
+      "en": "What’s going on with AI and Internet encryption?",
+      "summary_zh": "来源英文简讯：We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the",
+      "summary_en": "Publisher teaser: We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03976-2",
+      "zh": "The super El Niño is peaking — forecasts for 2027 are ominous",
+      "en": "The super El Niño is peaking — forecasts for 2027 are ominous",
+      "summary_zh": "来源英文简讯：The heat pouring out of the Pacific Ocean is driving global average",
+      "summary_en": "Publisher teaser: The heat pouring out of the Pacific Ocean is driving global average",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
       "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-03959-3",
       "zh": "Why AI alone can’t end language inequality in science",
       "en": "Why AI alone can’t end language inequality in science",
       "summary_zh": "来源英文简讯：Language support should be treated as shared scientific infrastructure, not a privilege available only to",
       "summary_en": "Publisher teaser: Language support should be treated as shared scientific infrastructure, not a privilege available only to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03930-2",
+      "zh": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "en": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "summary_zh": "来源英文简讯：Race to develop engineered tissue for damaged hearts heats up.",
+      "summary_en": "Publisher teaser: Race to develop engineered tissue for damaged hearts heats up.",
       "rss_preview": true
     },
     {
