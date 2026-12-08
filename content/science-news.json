@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-07T17:49:18.347727+08:00",
+  "checked_at": "2026-12-08T19:51:49.810492+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 41
+      "matching_items": 64
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,306 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04008-9",
+      "zh": "Research careers should extend beyond university walls",
+      "en": "Research careers should extend beyond university walls",
+      "summary_zh": "来源英文简讯：Research careers should extend beyond university walls",
+      "summary_en": "Publisher teaser: Research careers should extend beyond university walls",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04007-w",
+      "zh": "Clinical guidelines should flag pivotal trials",
+      "en": "Clinical guidelines should flag pivotal trials",
+      "summary_zh": "来源英文简讯：Clinical guidelines should flag pivotal trials",
+      "summary_en": "Publisher teaser: Clinical guidelines should flag pivotal trials",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04006-x",
+      "zh": "We should plan for the possibility of AI suffering",
+      "en": "We should plan for the possibility of AI suffering",
+      "summary_zh": "来源英文简讯：We should plan for the possibility of AI suffering",
+      "summary_en": "Publisher teaser: We should plan for the possibility of AI suffering",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04005-y",
+      "zh": "AI should free workers, not overburden them",
+      "en": "AI should free workers, not overburden them",
+      "summary_zh": "来源英文简讯：AI should free workers, not overburden them",
+      "summary_en": "Publisher teaser: AI should free workers, not overburden them",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03965-5",
+      "zh": "How to advance universal health coverage in the poorest countries",
+      "en": "How to advance universal health coverage in the poorest countries",
+      "summary_zh": "来源英文简讯：Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary",
+      "summary_en": "Publisher teaser: Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03618-7",
+      "zh": "Accelerating extinction risk for reef-building corals",
+      "en": "Accelerating extinction risk for reef-building corals",
+      "summary_zh": "来源英文简讯：One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus",
+      "summary_en": "Publisher teaser: One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/new-findings-upend-long-held-ideas-about-how-body-s-gateway-brain-actually-works",
+      "zh": "Findings upend long-held ideas about how brain’s key gateway works",
+      "en": "Findings upend long-held ideas about how brain’s key gateway works",
+      "summary_zh": "来源英文简讯：Studies reveal new rules for penetrating the blood-brain barrier, suggesting better ways to deliver",
+      "summary_en": "Publisher teaser: Studies reveal new rules for penetrating the blood-brain barrier, suggesting better ways to deliver",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/nasa-s-roman-telescope-reveals-its-first-sweeping-views",
+      "zh": "NASA’s Roman telescope reveals its first sweeping views",
+      "en": "NASA’s Roman telescope reveals its first sweeping views",
+      "summary_zh": "来源英文简讯：The survey observatory will map vast stretches of the sky and hunt for tens of thousands",
+      "summary_en": "Publisher teaser: The survey observatory will map vast stretches of the sky and hunt for tens of thousands",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04003-0",
+      "zh": "Nine books to help shape your science career in 2027",
+      "en": "Nine books to help shape your science career in 2027",
+      "summary_zh": "来源英文简讯：Must-reads for busy researchers who want to pace themselves, understand the barriers faced by",
+      "summary_en": "Publisher teaser: Must-reads for busy researchers who want to pace themselves, understand the barriers faced by",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03990-4",
+      "zh": "Cracked — researchers solve the paradox of egg shells",
+      "en": "Cracked — researchers solve the paradox of egg shells",
+      "summary_zh": "来源英文简讯：Strong but breakable bird eggs give up their secrets.",
+      "summary_en": "Publisher teaser: Strong but breakable bird eggs give up their secrets.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03978-0",
+      "zh": "Nature ’s 10 is a celebration of science for humanity",
+      "en": "Nature ’s 10 is a celebration of science for humanity",
+      "summary_zh": "来源英文简讯：In 2026, Nature recognizes people who informed and inspired, who persevered with difficult problems",
+      "summary_en": "Publisher teaser: In 2026, Nature recognizes people who informed and inspired, who persevered with difficult problems",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03967-3",
+      "zh": "Five joys and four frustrations of a life in science",
+      "en": "Five joys and four frustrations of a life in science",
+      "summary_zh": "来源英文简讯：From the thrill of discovery to being asked whether they ‘have a second’, scientists",
+      "summary_en": "Publisher teaser: From the thrill of discovery to being asked whether they ‘have a second’, scientists",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03966-4",
+      "zh": "Cancer vaccines: how to achieve access for all",
+      "en": "Cancer vaccines: how to achieve access for all",
+      "summary_zh": "来源英文简讯：Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But",
+      "summary_en": "Publisher teaser: Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03963-7",
+      "zh": "How secret work by female programmers laid the foundations for computing",
+      "en": "How secret work by female programmers laid the foundations for computing",
+      "summary_zh": "来源英文简讯：Stories of women at the US National Security Agency raise questions about who",
+      "summary_en": "Publisher teaser: Stories of women at the US National Security Agency raise questions about who",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03960-w",
+      "zh": "Beyond big pharma: these innovative routes can transform drug development",
+      "en": "Beyond big pharma: these innovative routes can transform drug development",
+      "summary_zh": "来源英文简讯：Alternative models provide more reliable ways to develop medicines so that they are available",
+      "summary_en": "Publisher teaser: Alternative models provide more reliable ways to develop medicines so that they are available",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03928-w",
+      "zh": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
+      "en": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
+      "summary_zh": "来源英文简讯：The Nancy Grace Roman Space Telescope will soon begin hunting for exoplanets",
+      "summary_en": "Publisher teaser: The Nancy Grace Roman Space Telescope will soon begin hunting for exoplanets",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03901-7",
+      "zh": "Versatile antibody defangs two types of snake-venom toxins",
+      "en": "Versatile antibody defangs two types of snake-venom toxins",
+      "summary_zh": "来源英文简讯：Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+      "summary_en": "Publisher teaser: Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03814-5",
+      "zh": "Will vibe-coded software help your research?",
+      "en": "Will vibe-coded software help your research?",
+      "summary_zh": "来源英文简讯：Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+      "summary_en": "Publisher teaser: Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03764-y",
+      "zh": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
+      "en": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
+      "summary_zh": "来源英文简讯：Annette Sohn explains how being open to opportunities led her to",
+      "summary_en": "Publisher teaser: Annette Sohn explains how being open to opportunities led her to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03740-6",
+      "zh": "The science sleuth who made a fortune by flagging thousands of errors",
+      "en": "The science sleuth who made a fortune by flagging thousands of errors",
+      "summary_zh": "来源英文简讯：Sholto David is part of Nature’s 10, a list of people who",
+      "summary_en": "Publisher teaser: Sholto David is part of Nature’s 10, a list of people who",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03739-z",
+      "zh": "Nature ’s 10: Ten people who helped to shape science in 2026",
+      "en": "Nature ’s 10: Ten people who helped to shape science in 2026",
+      "summary_zh": "来源英文简讯：A mathematician taking on AI giants, a glacier scientist trying to save",
+      "summary_en": "Publisher teaser: A mathematician taking on AI giants, a glacier scientist trying to save",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03738-0",
+      "zh": "The vaccine champion who filled a science void left by the US government",
+      "en": "The vaccine champion who filled a science void left by the US government",
+      "summary_zh": "来源英文简讯：Michael Osterholm is part of Nature’s 10, a list of people",
+      "summary_en": "Publisher teaser: Michael Osterholm is part of Nature’s 10, a list of people",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03737-1",
+      "zh": "The queen’s secret: this neuroscientist unlocked a major mystery of naked mole rat society",
+      "en": "The queen’s secret: this neuroscientist unlocked a major mystery of naked mole rat society",
+      "summary_zh": "来源英文简讯：Mohammed Khallaf is part of Nature’s 10, a list of",
+      "summary_en": "Publisher teaser: Mohammed Khallaf is part of Nature’s 10, a list of",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03736-2",
+      "zh": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
+      "en": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
+      "summary_zh": "来源英文简讯：Mohan Bahadur Chand is part of Nature’s 10, a list of people who",
+      "summary_en": "Publisher teaser: Mohan Bahadur Chand is part of Nature’s 10, a list of people who",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03735-3",
+      "zh": "This doctor is fighting the deadliest Ebola outbreak on record",
+      "en": "This doctor is fighting the deadliest Ebola outbreak on record",
+      "summary_zh": "来源英文简讯：Marie-Roseline Darnycka Bélizaire is part of Nature’s 10, a list of people who shaped",
+      "summary_en": "Publisher teaser: Marie-Roseline Darnycka Bélizaire is part of Nature’s 10, a list of people who shaped",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03734-4",
+      "zh": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer",
+      "en": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer",
+      "summary_zh": "来源英文简讯：Brian Wolpin is part of Nature’s 10, a list of people who",
+      "summary_en": "Publisher teaser: Brian Wolpin is part of Nature’s 10, a list of people who",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03733-5",
+      "zh": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+      "en": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+      "summary_zh": "来源英文简讯：Kelsey Young is part of Nature’s 10, a list of",
+      "summary_en": "Publisher teaser: Kelsey Young is part of Nature’s 10, a list of",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03732-6",
+      "zh": "This physicist found incredibly rare ‘glueball’ particles after a two-decade hunt",
+      "en": "This physicist found incredibly rare ‘glueball’ particles after a two-decade hunt",
+      "summary_zh": "来源英文简讯：Yanping Huang is part of Nature’s 10, a list of people who shaped",
+      "summary_en": "Publisher teaser: Yanping Huang is part of Nature’s 10, a list of people who shaped",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03731-7",
+      "zh": "This climate scientist provided cool guidance amid record heat",
+      "en": "This climate scientist provided cool guidance amid record heat",
+      "summary_zh": "来源英文简讯：Samantha Burgess is part of Nature’s 10, a list of people who shaped science in",
+      "summary_en": "Publisher teaser: Samantha Burgess is part of Nature’s 10, a list of people who shaped science in",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03730-8",
+      "zh": "The mathematician at the centre of the AI storm",
+      "en": "The mathematician at the centre of the AI storm",
+      "summary_zh": "来源英文简讯：Tristan Buckmaster is part of Nature’s 10, a list of people who shaped science in",
+      "summary_en": "Publisher teaser: Tristan Buckmaster is part of Nature’s 10, a list of people who shaped science in",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-05",
       "source": "Nature",
@@ -45,6 +345,16 @@
       "en": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
       "summary_zh": "来源英文简讯：Move to create more coherent approach to European R&D should have gone",
       "summary_en": "Publisher teaser: Move to create more coherent approach to European R&D should have gone",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04001-2",
+      "zh": "Daily briefing: NIH rule could transform academic publishing",
+      "en": "Daily briefing: NIH rule could transform academic publishing",
+      "summary_zh": "来源英文简讯：The move could see all NIH-funded research published as a preprint before peer review. Plus, get",
+      "summary_en": "Publisher teaser: The move could see all NIH-funded research published as a preprint before peer review. Plus, get",
       "rss_preview": true
     },
     {
@@ -200,6 +510,16 @@
     {
       "date": "2026-12-03",
       "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03988-y",
+      "zh": "Daily briefing: How tardigrades survive total dehydration",
+      "en": "Daily briefing: How tardigrades survive total dehydration",
+      "summary_zh": "来源英文简讯：When water bears aren’t wet, the best science images and Gaia data reveal hidden black holes and",
+      "summary_en": "Publisher teaser: When water bears aren’t wet, the best science images and Gaia data reveal hidden black holes and",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-03971-7",
       "zh": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
       "en": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
@@ -243,8 +563,8 @@
       "url": "https://www.nature.com/articles/d41586-026-03876-5",
       "zh": "What is Lean? A guide to the software verifying AI maths breakthroughs",
       "en": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-      "summary_zh": "来源英文简讯：The once-obscure system has been instrumental in validating proofs of groundbreaking maths",
-      "summary_en": "Publisher teaser: The once-obscure system has been instrumental in validating proofs of groundbreaking maths",
+      "summary_zh": "来源英文简讯：The once-obscure system has been instrumental in validating groundbreaking proofs.",
+      "summary_en": "Publisher teaser: The once-obscure system has been instrumental in validating groundbreaking proofs.",
       "rss_preview": true
     },
     {
