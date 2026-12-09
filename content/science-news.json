@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-08T19:51:49.810492+08:00",
+  "checked_at": "2026-12-09T20:45:10.400360+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 64
+      "matching_items": 62
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,96 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04017-8",
+      "zh": "AI’s water use is colossal — scientists are now revealing just how big",
+      "en": "AI’s water use is colossal — scientists are now revealing just how big",
+      "summary_zh": "来源英文简讯：AI data centres already devour vast quantities of water. Precisely how",
+      "summary_en": "Publisher teaser: AI data centres already devour vast quantities of water. Precisely how",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03962-8",
+      "zh": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+      "en": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+      "summary_zh": "来源英文简讯：Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision",
+      "summary_en": "Publisher teaser: Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/u-k-should-double-window-human-embryo-studies-says-bioethics-group",
+      "zh": "U.K. should double window for human embryo studies, says bioethics group",
+      "en": "U.K. should double window for human embryo studies, says bioethics group",
+      "summary_zh": "来源英文简讯：Nuffield Council recommends changing law banning studies of embryos older than 14 days",
+      "summary_en": "Publisher teaser: Nuffield Council recommends changing law banning studies of embryos older than 14 days",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/nih-moves-cancel-controversial-research-agreement-defense-department",
+      "zh": "NIH moves to cancel controversial research agreement with Defense Department",
+      "en": "NIH moves to cancel controversial research agreement with Defense Department",
+      "summary_zh": "来源英文简讯：Pact provoked concern billions of dollars would shift from infectious disease institute to Pentagon",
+      "summary_en": "Publisher teaser: Pact provoked concern billions of dollars would shift from infectious disease institute to Pentagon",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/new-york-city-has-300-million-methane-leak",
+      "zh": "New York City has a $300 million methane leak",
+      "en": "New York City has a $300 million methane leak",
+      "summary_zh": "来源英文简讯：Inefficient boilers vent the planet-warming gas without properly burning it",
+      "summary_en": "Publisher teaser: Inefficient boilers vent the planet-warming gas without properly burning it",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/horses-may-supercharge-their-speed-burning-toxic-sulfur",
+      "zh": "Horses may supercharge their muscles by burning toxic amounts of sulfur",
+      "en": "Horses may supercharge their muscles by burning toxic amounts of sulfur",
+      "summary_zh": "来源英文简讯：A metabolic pathway that fueled the earliest microbes re-emerged in horse evolution",
+      "summary_en": "Publisher teaser: A metabolic pathway that fueled the earliest microbes re-emerged in horse evolution",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/after-trial-deaths-china-doubles-down-gene-therapy",
+      "zh": "After trial deaths, China doubles down on gene therapy",
+      "en": "After trial deaths, China doubles down on gene therapy",
+      "summary_zh": "来源英文简讯：Beijing and Shanghai pledge financing and tighter oversight",
+      "summary_en": "Publisher teaser: Beijing and Shanghai pledge financing and tighter oversight",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04027-6",
+      "zh": "Daily briefing: Meet the people who shaped science in 2026",
+      "en": "Daily briefing: Meet the people who shaped science in 2026",
+      "summary_zh": "来源英文简讯：Nature’s 10 celebrates the individuals who informed and inspired us this year. Plus, the",
+      "summary_en": "Publisher teaser: Nature’s 10 celebrates the individuals who informed and inspired us this year. Plus, the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04018-7",
+      "zh": "Fast-warming Arctic sets record for greenness in 2026",
+      "en": "Fast-warming Arctic sets record for greenness in 2026",
+      "summary_zh": "来源英文简讯：The Arctic Report Card, which lost US government support this year, also describes the first acidified",
+      "summary_en": "Publisher teaser: The Arctic Report Card, which lost US government support this year, also describes the first acidified",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-08",
       "source": "Nature",
@@ -60,6 +150,36 @@
     {
       "date": "2026-12-08",
       "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03983-3",
+      "zh": "Found: supervolcano’s secret magma stash",
+      "en": "Found: supervolcano’s secret magma stash",
+      "summary_zh": "来源英文简讯：Scientists estimate that the reservoir beneath the Toba supervolcano holds roughly 180 cubic kilometres of molten rock, which could",
+      "summary_en": "Publisher teaser: Scientists estimate that the reservoir beneath the Toba supervolcano holds roughly 180 cubic kilometres of molten rock, which could",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03977-1",
+      "zh": "AI’s dangers were exposed in 2026 — but they are not inevitable",
+      "en": "AI’s dangers were exposed in 2026 — but they are not inevitable",
+      "summary_zh": "来源英文简讯：In the first of a three-part series on artificial intelligence and science,",
+      "summary_en": "Publisher teaser: In the first of a three-part series on artificial intelligence and science,",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03970-8",
+      "zh": "The NSF has never gone this long without a permanent leader — and there’s no end in sight",
+      "en": "The NSF has never gone this long without a permanent leader — and there’s no end in sight",
+      "summary_zh": "来源英文简讯：National Science Foundation staff members told",
+      "summary_en": "Publisher teaser: National Science Foundation staff members told",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-03965-5",
       "zh": "How to advance universal health coverage in the poorest countries",
       "en": "How to advance universal health coverage in the poorest countries",
@@ -70,11 +190,51 @@
     {
       "date": "2026-12-08",
       "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03961-9",
+      "zh": "The world is facing a critical shortage of metals — these rock-eating microbes could help",
+      "en": "The world is facing a critical shortage of metals — these rock-eating microbes could help",
+      "summary_zh": "来源英文简讯：Bioengineers are developing specialized microbes to extract key metals",
+      "summary_en": "Publisher teaser: Bioengineers are developing specialized microbes to extract key metals",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03923-1",
+      "zh": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+      "en": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+      "summary_zh": "来源英文简讯：Genes that can cause resistance to the class of antibiotics that includes penicillin were found",
+      "summary_en": "Publisher teaser: Genes that can cause resistance to the class of antibiotics that includes penicillin were found",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03727-3",
+      "zh": "Festive wishes from Nature",
+      "en": "Festive wishes from Nature",
+      "summary_zh": "来源英文简讯：A special seasonal message for News & Views readers, and biting insects turn their nose up at one Nature reader.",
+      "summary_en": "Publisher teaser: A special seasonal message for News & Views readers, and biting insects turn their nose up at one Nature reader.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-03618-7",
       "zh": "Accelerating extinction risk for reef-building corals",
       "en": "Accelerating extinction risk for reef-building corals",
       "summary_zh": "来源英文简讯：One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus",
       "summary_en": "Publisher teaser: One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/workhorse-quantum-computing-gets-long-overdue-makeover",
+      "zh": "A workhorse of quantum computing gets a long-overdue makeover",
+      "en": "A workhorse of quantum computing gets a long-overdue makeover",
+      "summary_zh": "来源英文简讯：New Josephson junction outperforms conventional versions in tests of superconducting qubits",
+      "summary_en": "Publisher teaser: New Josephson junction outperforms conventional versions in tests of superconducting qubits",
       "rss_preview": true
     },
     {
@@ -95,6 +255,16 @@
       "en": "NASA’s Roman telescope reveals its first sweeping views",
       "summary_zh": "来源英文简讯：The survey observatory will map vast stretches of the sky and hunt for tens of thousands",
       "summary_en": "Publisher teaser: The survey observatory will map vast stretches of the sky and hunt for tens of thousands",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04011-0",
+      "zh": "Daily briefing: How to create an unpoppable bubble",
+      "en": "Daily briefing: How to create an unpoppable bubble",
+      "summary_zh": "来源英文简讯：A vibrating surface keeps bubbles stable for days. Plus, OpenAI has claimed to have disproved the",
+      "summary_en": "Publisher teaser: A vibrating surface keeps bubbles stable for days. Plus, OpenAI has claimed to have disproved the",
       "rss_preview": true
     },
     {
