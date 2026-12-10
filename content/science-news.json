@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-09T20:45:10.400360+08:00",
+  "checked_at": "2026-12-10T23:22:28.382783+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 62
+      "matching_items": 39
     },
     "Science": {
       "ok": true,
@@ -18,6 +18,106 @@
   "summary_mode": "rss_preview",
   "items": [
     {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04034-7",
+      "zh": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+      "en": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+      "summary_zh": "来源英文简讯：Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders",
+      "summary_en": "Publisher teaser: Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03991-3",
+      "zh": "The maggot makes the Malbec",
+      "en": "The maggot makes the Malbec",
+      "summary_zh": "来源英文简讯：Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
+      "summary_en": "Publisher teaser: Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03855-w",
+      "zh": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
+      "en": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
+      "summary_zh": "来源英文简讯：Test your knowledge of astronomical disguises, champion robots, knitting conundrums",
+      "summary_en": "Publisher teaser: Test your knowledge of astronomical disguises, champion robots, knitting conundrums",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03758-w",
+      "zh": "How to spot a sham scientific society — and protect your reputation",
+      "en": "How to spot a sham scientific society — and protect your reputation",
+      "summary_zh": "来源英文简讯：As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity",
+      "summary_en": "Publisher teaser: As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago",
+      "zh": "Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago",
+      "en": "Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago",
+      "summary_zh": "来源英文简讯：Stone blades and cracked bones reveal sophisticated teamwork in a",
+      "summary_en": "Publisher teaser: Stone blades and cracked bones reveal sophisticated teamwork in a",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/new-way-monitor-atmosphere-takes-flight",
+      "zh": "A new way to monitor the atmosphere takes flight",
+      "en": "A new way to monitor the atmosphere takes flight",
+      "summary_zh": "来源英文简讯：NOAA is attaching a sensor to commercial aircraft that could fill gaps in weather and",
+      "summary_en": "Publisher teaser: NOAA is attaching a sensor to commercial aircraft that could fill gaps in weather and",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/new-far-right-state-government-could-shake-german-research",
+      "zh": "New far-right state government could shake up German research",
+      "en": "New far-right state government could shake up German research",
+      "summary_zh": "来源英文简讯：AfD promises to reform universities in Saxony-Anhalt and remove “ideology” from research, but its victory",
+      "summary_en": "Publisher teaser: AfD promises to reform universities in Saxony-Anhalt and remove “ideology” from research, but its victory",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/math-teacher-heads-congress-former-students-part-his-team",
+      "zh": "Math teacher heads to Congress—with former students as part of his team",
+      "en": "Math teacher heads to Congress—with former students as part of his team",
+      "summary_zh": "来源英文简讯：Democrat Jake Johnson inspired a generation of Minnesota students to work on",
+      "summary_en": "Publisher teaser: Democrat Jake Johnson inspired a generation of Minnesota students to work on",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04049-0",
+      "zh": "Daily briefing: How much water does AI really consume?",
+      "en": "Daily briefing: How much water does AI really consume?",
+      "summary_zh": "来源英文简讯：Measuring the technology’s water footprint is no mean feat. Plus, a rescued report card reveals",
+      "summary_en": "Publisher teaser: Measuring the technology’s water footprint is no mean feat. Plus, a rescued report card reveals",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04029-4",
+      "zh": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+      "en": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+      "summary_zh": "来源英文简讯：Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of",
+      "summary_en": "Publisher teaser: Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of",
+      "rss_preview": true
+    },
+    {
       "date": "2026-12-09",
       "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-04017-8",
@@ -30,11 +130,151 @@
     {
       "date": "2026-12-09",
       "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04004-z",
+      "zh": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
+      "en": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
+      "summary_zh": "来源英文简讯：A newfound enzyme snips open the mitochondrial genome in fruit-fly sperm, paving the way",
+      "summary_en": "Publisher teaser: A newfound enzyme snips open the mitochondrial genome in fruit-fly sperm, paving the way",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03997-x",
+      "zh": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
+      "en": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
+      "summary_zh": "来源英文简讯：Massive cavities play a part in shaping our galaxy and dictating",
+      "summary_en": "Publisher teaser: Massive cavities play a part in shaping our galaxy and dictating",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03996-y",
+      "zh": "These are the top wild creatures living in people’s homes",
+      "en": "These are the top wild creatures living in people’s homes",
+      "summary_zh": "来源英文简讯：Volunteer scientists in Canada and the United States recorded thousands of species, including insects,",
+      "summary_en": "Publisher teaser: Volunteer scientists in Canada and the United States recorded thousands of species, including insects,",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-03962-8",
       "zh": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
       "en": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
       "summary_zh": "来源英文简讯：Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision",
       "summary_en": "Publisher teaser: Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03956-6",
+      "zh": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
+      "en": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
+      "summary_zh": "来源英文简讯：Educators are testing ways to upskill students as new technology rattles the",
+      "summary_en": "Publisher teaser: Educators are testing ways to upskill students as new technology rattles the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03933-z",
+      "zh": "Quantum-photonic circuits made at chip size by combining materials",
+      "en": "Quantum-photonic circuits made at chip size by combining materials",
+      "summary_zh": "来源英文简讯：Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion",
+      "summary_en": "Publisher teaser: Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03918-y",
+      "zh": "China is the global leader in clinical trials — and it’s changing what drugs get made",
+      "en": "China is the global leader in clinical trials — and it’s changing what drugs get made",
+      "summary_zh": "来源英文简讯：Although most new medicines developed last year came",
+      "summary_en": "Publisher teaser: Although most new medicines developed last year came",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03786-6",
+      "zh": "Humanoid robots have achieved a surgical first — what comes next?",
+      "en": "Humanoid robots have achieved a surgical first — what comes next?",
+      "summary_zh": "来源英文简讯：With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future",
+      "summary_en": "Publisher teaser: With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03698-5",
+      "zh": "Elephant carcass sheds light on early human tool-making and diet",
+      "en": "Elephant carcass sheds light on early human tool-making and diet",
+      "summary_zh": "来源英文简讯：A 2.6-million-year-old elephant carcass associated with stone tools shows how early hominins exploited large",
+      "summary_en": "Publisher teaser: A 2.6-million-year-old elephant carcass associated with stone tools shows how early hominins exploited large",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03688-7",
+      "zh": "Breakthrough in self-assembly process could usher in next-generation displays",
+      "en": "Breakthrough in self-assembly process could usher in next-generation displays",
+      "summary_zh": "来源英文简讯：The record has been broken for the smallest LEDs that can be assembled to form",
+      "summary_en": "Publisher teaser: The record has been broken for the smallest LEDs that can be assembled to form",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03619-6",
+      "zh": "Ancient DNA traces the origins of European dog breeds",
+      "en": "Ancient DNA traces the origins of European dog breeds",
+      "summary_zh": "来源英文简讯：An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to",
+      "summary_en": "Publisher teaser: An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03617-8",
+      "zh": "Global warming will weaken ocean currents — could this make Europe colder?",
+      "en": "Global warming will weaken ocean currents — could this make Europe colder?",
+      "summary_zh": "来源英文简讯：An ocean circulation system that causes much of Europe to have mild",
+      "summary_en": "Publisher teaser: An ocean circulation system that causes much of Europe to have mild",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03528-8",
+      "zh": "The Patch Man",
+      "en": "The Patch Man",
+      "summary_zh": "来源英文简讯：No escape?",
+      "summary_en": "Publisher teaser: No escape?",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03460-x",
+      "zh": "Why some scientists leave the lab for finance",
+      "en": "Why some scientists leave the lab for finance",
+      "summary_zh": "来源英文简讯：Three people who made the move explain the benefits of a career change and how their",
+      "summary_en": "Publisher teaser: Three people who made the move explain the benefits of a career change and how their",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03457-6",
+      "zh": "Peak crisis for Cuban science as power cuts bite",
+      "en": "Peak crisis for Cuban science as power cuts bite",
+      "summary_zh": "来源英文简讯：US-imposed sanctions against the island nation are having a major impact on its science sector.",
+      "summary_en": "Publisher teaser: US-imposed sanctions against the island nation are having a major impact on its science sector.",
       "rss_preview": true
     },
     {
@@ -103,8 +343,8 @@
       "url": "https://www.nature.com/articles/d41586-026-04018-7",
       "zh": "Fast-warming Arctic sets record for greenness in 2026",
       "en": "Fast-warming Arctic sets record for greenness in 2026",
-      "summary_zh": "来源英文简讯：The Arctic Report Card, which lost US government support this year, also describes the first acidified",
-      "summary_en": "Publisher teaser: The Arctic Report Card, which lost US government support this year, also describes the first acidified",
+      "summary_zh": "来源英文简讯：The Arctic Report Card, which lost US government support this year, also describes the first ocean",
+      "summary_en": "Publisher teaser: The Arctic Report Card, which lost US government support this year, also describes the first ocean",
       "rss_preview": true
     },
     {
