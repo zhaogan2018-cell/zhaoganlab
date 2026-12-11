@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-10T23:22:28.382783+08:00",
+  "checked_at": "2026-12-12T00:22:57.257464+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 39
+      "matching_items": 42
     },
     "Science": {
       "ok": true,
@@ -18,6 +18,136 @@
   "summary_mode": "rss_preview",
   "items": [
     {
+      "date": "2026-12-11",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04061-4",
+      "zh": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+      "en": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+      "summary_zh": "来源英文简讯：Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on",
+      "summary_en": "Publisher teaser: Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03914-2",
+      "zh": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "en": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "summary_zh": "来源英文简讯：Artificial intelligence has torn through some of the toughest problems",
+      "summary_en": "Publisher teaser: Artificial intelligence has torn through some of the toughest problems",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03530-0",
+      "zh": "The last famous astronaut",
+      "en": "The last famous astronaut",
+      "summary_zh": "来源英文简讯：Reality check.",
+      "summary_en": "Publisher teaser: Reality check.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/simple-cheap-treatment-cuts-cholera-risk-children",
+      "zh": "Simple, cheap treatment cuts cholera risk in children",
+      "en": "Simple, cheap treatment cuts cholera risk in children",
+      "summary_zh": "来源英文简讯：One dose of an antibiotic can prevent disease in kids who live with a newly diagnosed",
+      "summary_en": "Publisher teaser: One dose of an antibiotic can prevent disease in kids who live with a newly diagnosed",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/new-telescope-data-complicate-search-life-saturn-s-moon",
+      "zh": "New telescope data complicate search for life on Saturn’s moon",
+      "en": "New telescope data complicate search for life on Saturn’s moon",
+      "summary_zh": "来源英文简讯：Plumes at Enceladus may be evaporating surface ice, not ocean spray",
+      "summary_en": "Publisher teaser: Plumes at Enceladus may be evaporating surface ice, not ocean spray",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/many-more-victims-nuclear-tests-french-polynesia-set-receive-compensation",
+      "zh": "Many more victims of nuclear tests in French Polynesia set to receive compensation",
+      "en": "Many more victims of nuclear tests in French Polynesia set to receive compensation",
+      "summary_zh": "来源英文简讯：France reacts to investigation that found government underestimated radiation exposure",
+      "summary_en": "Publisher teaser: France reacts to investigation that found government underestimated radiation exposure",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/dough-blobs-unearthed-amazon-reveal-residents-made-bread-hundreds-years-ago",
+      "zh": "Dough! Blobs unearthed in the Amazon reveal residents made bread hundreds of years ago",
+      "en": "Dough! Blobs unearthed in the Amazon reveal residents made bread hundreds of years ago",
+      "summary_zh": "来源英文简讯：Find reveals the history of breadmaking extends far beyond the",
+      "summary_en": "Publisher teaser: Find reveals the history of breadmaking extends far beyond the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people",
+      "zh": "Did the 1977 ‘Russian flu’ really kill 700,000 people?",
+      "en": "Did the 1977 ‘Russian flu’ really kill 700,000 people?",
+      "summary_zh": "来源英文简讯：Scientists likely caused the accidental release of an old virus, triggering a pandemic. But its",
+      "summary_en": "Publisher teaser: Scientists likely caused the accidental release of an old virus, triggering a pandemic. But its",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/crackdown-flimsy-health-survey-papers-makes-dent",
+      "zh": "Crackdown on flimsy health survey papers makes a dent",
+      "en": "Crackdown on flimsy health survey papers makes a dent",
+      "summary_zh": "来源英文简讯：New policies at some journals to restrict use of U.S. survey data helped—but other publications",
+      "summary_en": "Publisher teaser: New policies at some journals to restrict use of U.S. survey data helped—but other publications",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism",
+      "zh": "Can injections of mitochondria combat aging and disease? Bold idea faces skepticism",
+      "en": "Can injections of mitochondria combat aging and disease? Bold idea faces skepticism",
+      "summary_zh": "来源英文简讯：As transplants of cells’ energy generators draw investment and human trials, some",
+      "summary_en": "Publisher teaser: As transplants of cells’ energy generators draw investment and human trials, some",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04063-2",
+      "zh": "AI researchers’ big fear: being responsible for a technology they do not control",
+      "en": "AI researchers’ big fear: being responsible for a technology they do not control",
+      "summary_zh": "来源英文简讯：At the NeurIPS AI conference, scientists are grappling with the feeling",
+      "summary_en": "Publisher teaser: At the NeurIPS AI conference, scientists are grappling with the feeling",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04042-7",
+      "zh": "New AlphaFold model maps hidden chemical signals in cells",
+      "en": "New AlphaFold model maps hidden chemical signals in cells",
+      "summary_zh": "来源英文简讯：The tool predicts the activity of ‘kinase’ enzymes and could be a component of a",
+      "summary_en": "Publisher teaser: The tool predicts the activity of ‘kinase’ enzymes and could be a component of a",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04041-8",
+      "zh": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+      "en": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+      "summary_zh": "来源英文简讯：A tiny jellyfish that can return to a youthful state might offer clues",
+      "summary_en": "Publisher teaser: A tiny jellyfish that can return to a youthful state might offer clues",
+      "rss_preview": true
+    },
+    {
       "date": "2026-12-10",
       "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-04034-7",
@@ -25,6 +155,26 @@
       "en": "I work with an astronaut on Earth-bound research — perhaps you could, too",
       "summary_zh": "来源英文简讯：Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders",
       "summary_en": "Publisher teaser: Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04030-x",
+      "zh": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+      "en": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+      "summary_zh": "来源英文简讯：Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
+      "summary_en": "Publisher teaser: Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04009-8",
+      "zh": "Brains co-opted by cancer can unleash damage across the body",
+      "en": "Brains co-opted by cancer can unleash damage across the body",
+      "summary_zh": "来源英文简讯：A single mutation sparks tumour–brain communication that helps cancer to grow.",
+      "summary_en": "Publisher teaser: A single mutation sparks tumour–brain communication that helps cancer to grow.",
       "rss_preview": true
     },
     {
@@ -45,6 +195,16 @@
       "en": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
       "summary_zh": "来源英文简讯：Test your knowledge of astronomical disguises, champion robots, knitting conundrums",
       "summary_en": "Publisher teaser: Test your knowledge of astronomical disguises, champion robots, knitting conundrums",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03850-1",
+      "zh": "What’s a Nobel prize really worth?",
+      "en": "What’s a Nobel prize really worth?",
+      "summary_zh": "来源英文简讯：Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as",
+      "summary_en": "Publisher teaser: Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as",
       "rss_preview": true
     },
     {
@@ -123,8 +283,8 @@
       "url": "https://www.nature.com/articles/d41586-026-04017-8",
       "zh": "AI’s water use is colossal — scientists are now revealing just how big",
       "en": "AI’s water use is colossal — scientists are now revealing just how big",
-      "summary_zh": "来源英文简讯：AI data centres already devour vast quantities of water. Precisely how",
-      "summary_en": "Publisher teaser: AI data centres already devour vast quantities of water. Precisely how",
+      "summary_zh": "来源英文简讯：Data centres already devour vast quantities of water and consumption is",
+      "summary_en": "Publisher teaser: Data centres already devour vast quantities of water and consumption is",
       "rss_preview": true
     },
     {
@@ -133,8 +293,8 @@
       "url": "https://www.nature.com/articles/d41586-026-04004-z",
       "zh": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
       "en": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
-      "summary_zh": "来源英文简讯：A newfound enzyme snips open the mitochondrial genome in fruit-fly sperm, paving the way",
-      "summary_en": "Publisher teaser: A newfound enzyme snips open the mitochondrial genome in fruit-fly sperm, paving the way",
+      "summary_zh": "来源英文简讯：A new-found enzyme slices open the mitochondrial genome in fruit-fly sperm, paving the way",
+      "summary_en": "Publisher teaser: A new-found enzyme slices open the mitochondrial genome in fruit-fly sperm, paving the way",
       "rss_preview": true
     },
     {
@@ -143,8 +303,8 @@
       "url": "https://www.nature.com/articles/d41586-026-03997-x",
       "zh": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
       "en": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
-      "summary_zh": "来源英文简讯：Massive cavities play a part in shaping our galaxy and dictating",
-      "summary_en": "Publisher teaser: Massive cavities play a part in shaping our galaxy and dictating",
+      "summary_zh": "来源英文简讯：Massive cavities play a part in shaping our Galaxy and dictating",
+      "summary_en": "Publisher teaser: Massive cavities play a part in shaping our Galaxy and dictating",
       "rss_preview": true
     },
     {
