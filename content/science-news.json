@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-12T00:22:57.257464+08:00",
+  "checked_at": "2026-12-12T23:35:17.353860+08:00",
   "sources": {
     "Nature": {
       "ok": true,
@@ -18,6 +18,96 @@
   "summary_mode": "rss_preview",
   "items": [
     {
+      "date": "2026-12-12",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04068-x",
+      "zh": "US lawmakers block controversial White House science overhaul",
+      "en": "US lawmakers block controversial White House science overhaul",
+      "summary_zh": "来源英文简讯：The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the",
+      "summary_en": "Publisher teaser: The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/watch-world-s-fastest-swimming-bacterium-action",
+      "zh": "Watch the world’s fastest swimming bacterium in action",
+      "en": "Watch the world’s fastest swimming bacterium in action",
+      "summary_zh": "来源英文简讯：Marine microbes double previous speed record and move like a school of fish",
+      "summary_en": "Publisher teaser: Marine microbes double previous speed record and move like a school of fish",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle",
+      "zh": "Trigger for Earth’s greatest mass extinction may be buried in the mantle",
+      "en": "Trigger for Earth’s greatest mass extinction may be buried in the mantle",
+      "summary_zh": "来源英文简讯：Mysterious blob of rock suggests how the massive volcanic eruptions behind the",
+      "summary_en": "Publisher teaser: Mysterious blob of rock suggests how the massive volcanic eruptions behind the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "zh": "Southern Ocean nears ominous shell-dissolving threshold",
+      "en": "Southern Ocean nears ominous shell-dissolving threshold",
+      "summary_zh": "来源英文简讯：Robotic floats show Antarctic waters are a few years away from an acidification tipping point",
+      "summary_en": "Publisher teaser: Robotic floats show Antarctic waters are a few years away from an acidification tipping point",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised",
+      "zh": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+      "en": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+      "summary_zh": "来源英文简讯：But expenditures could fall this year because agencies are making fewer new",
+      "summary_en": "Publisher teaser: But expenditures could fall this year because agencies are making fewer new",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/early-evolution-flight-took-twisty-path",
+      "zh": "The early evolution of flight took a twisty path",
+      "en": "The early evolution of flight took a twisty path",
+      "summary_zh": "来源英文简讯：Denser air and specialized anatomy may have helped some early aviators take to the skies",
+      "summary_en": "Publisher teaser: Denser air and specialized anatomy may have helped some early aviators take to the skies",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material",
+      "zh": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+      "en": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+      "summary_zh": "来源英文简讯：Unusual find in naturally layered rock could give researchers a",
+      "summary_en": "Publisher teaser: Unusual find in naturally layered rock could give researchers a",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04071-2",
+      "zh": "Briefing Chat: Live from the world’s biggest AI conference",
+      "en": "Briefing Chat: Live from the world’s biggest AI conference",
+      "summary_zh": "来源英文简讯：We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears",
+      "summary_en": "Publisher teaser: We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04062-3",
+      "zh": "Surge in delayed grant renewals at NIH linked to political screening",
+      "en": "Surge in delayed grant renewals at NIH linked to political screening",
+      "summary_zh": "来源英文简讯：Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were",
+      "summary_en": "Publisher teaser: Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were",
+      "rss_preview": true
+    },
+    {
       "date": "2026-12-11",
       "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-04061-4",
@@ -30,11 +120,31 @@
     {
       "date": "2026-12-11",
       "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03995-z",
+      "zh": "How humpback whales beat the heat in tropical waters",
+      "en": "How humpback whales beat the heat in tropical waters",
+      "summary_zh": "来源英文简讯：Large flippers and tails help the blubber-laden animals to keep their cool.",
+      "summary_en": "Publisher teaser: Large flippers and tails help the blubber-laden animals to keep their cool.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-03914-2",
       "zh": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
       "en": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
       "summary_zh": "来源英文简讯：Artificial intelligence has torn through some of the toughest problems",
       "summary_en": "Publisher teaser: Artificial intelligence has torn through some of the toughest problems",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03691-y",
+      "zh": "Tracking microplastics in wild ecosystems",
+      "en": "Tracking microplastics in wild ecosystems",
+      "summary_zh": "来源英文简讯：Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global environmental processes.",
+      "summary_en": "Publisher teaser: Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global environmental processes.",
       "rss_preview": true
     },
     {
