@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-13T22:26:04.720267+08:00",
+  "checked_at": "2026-12-14T23:38:03.790970+08:00",
   "sources": {
     "Nature": {
       "ok": true,
@@ -17,6 +17,56 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-14",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04039-2",
+      "zh": "How the G20 can support disaster resilience",
+      "en": "How the G20 can support disaster resilience",
+      "summary_zh": "来源英文简讯：Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to",
+      "summary_en": "Publisher teaser: Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04038-3",
+      "zh": "‘Unplug’ — the best way to resist the rise of the artificial state",
+      "en": "‘Unplug’ — the best way to resist the rise of the artificial state",
+      "summary_zh": "来源英文简讯：An impassioned, provocative and wide-ranging account asks how increasingly smart machines",
+      "summary_en": "Publisher teaser: An impassioned, provocative and wide-ranging account asks how increasingly smart machines",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04037-4",
+      "zh": "Eat, shoot or leave: how should we handle invasive species?",
+      "en": "Eat, shoot or leave: how should we handle invasive species?",
+      "summary_zh": "来源英文简讯：Academics and activists have long debated whether and how to prevent non-native plants and",
+      "summary_en": "Publisher teaser: Academics and activists have long debated whether and how to prevent non-native plants and",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03984-2",
+      "zh": "The best science images of 2026 — Nature ’s picks",
+      "en": "The best science images of 2026 — Nature ’s picks",
+      "summary_zh": "来源英文简讯：Marvels of microscopy, daring space missions, unusually athletic robots and more.",
+      "summary_en": "Publisher teaser: Marvels of microscopy, daring space missions, unusually athletic robots and more.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03458-5",
+      "zh": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
+      "en": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
+      "summary_zh": "来源英文简讯：The Nobel prize-winning chemist’s achievements are amazing. But why is she the",
+      "summary_en": "Publisher teaser: The Nobel prize-winning chemist’s achievements are amazing. But why is she the",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-12",
       "source": "Nature",
