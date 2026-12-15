@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-14T23:38:03.790970+08:00",
+  "checked_at": "2026-12-16T04:18:47.548803+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 42
+      "matching_items": 56
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,166 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-15",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
+      "zh": "Earth’s ancient magnetic field was nearly as strong as today’s",
+      "en": "Earth’s ancient magnetic field was nearly as strong as today’s",
+      "summary_zh": "来源英文简讯：New technique casts doubt on past measures of ancient field strength",
+      "summary_en": "Publisher teaser: New technique casts doubt on past measures of ancient field strength",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
+      "zh": "AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators",
+      "en": "AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators",
+      "summary_zh": "来源英文简讯：Trawl through millions of papers captures high-profile journals and authors—including",
+      "summary_en": "Publisher teaser: Trawl through millions of papers captures high-profile journals and authors—including",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+      "zh": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+      "en": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+      "summary_zh": "来源英文简讯：Bulk of projects now recommended for funding had been discarded",
+      "summary_en": "Publisher teaser: Bulk of projects now recommended for funding had been discarded",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04089-6",
+      "zh": "Pay reviewers for quality, not just speed",
+      "en": "Pay reviewers for quality, not just speed",
+      "summary_zh": "来源英文简讯：Pay reviewers for quality, not just speed",
+      "summary_en": "Publisher teaser: Pay reviewers for quality, not just speed",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04088-7",
+      "zh": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "en": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "summary_zh": "来源英文简讯：Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "summary_en": "Publisher teaser: Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04087-8",
+      "zh": "AI data centres must account for seasonal water stress",
+      "en": "AI data centres must account for seasonal water stress",
+      "summary_zh": "来源英文简讯：AI data centres must account for seasonal water stress",
+      "summary_en": "Publisher teaser: AI data centres must account for seasonal water stress",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04086-9",
+      "zh": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "en": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "summary_zh": "来源英文简讯：Who gets trusted access to frontier AI during a disease outbreak?",
+      "summary_en": "Publisher teaser: Who gets trusted access to frontier AI during a disease outbreak?",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04069-w",
+      "zh": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+      "en": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+      "summary_zh": "来源英文简讯：We asked scientists at the world’s biggest AI research conference for",
+      "summary_en": "Publisher teaser: We asked scientists at the world’s biggest AI research conference for",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04040-9",
+      "zh": "How I’m using AI to help biologists reinvent discovery",
+      "en": "How I’m using AI to help biologists reinvent discovery",
+      "summary_zh": "来源英文简讯：A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and",
+      "summary_en": "Publisher teaser: A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04036-5",
+      "zh": "CRISPR was meant to transform medicine. What’s holding it back?",
+      "en": "CRISPR was meant to transform medicine. What’s holding it back?",
+      "summary_zh": "来源英文简讯：Researchers are confident that a new era of gene-editing therapies is imminent, but several",
+      "summary_en": "Publisher teaser: Researchers are confident that a new era of gene-editing therapies is imminent, but several",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03979-z",
+      "zh": "Is biology AI’s biggest challenge?",
+      "en": "Is biology AI’s biggest challenge?",
+      "summary_zh": "来源英文简讯：Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to",
+      "summary_en": "Publisher teaser: Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03728-2",
+      "zh": "Reflections on the work of J. J. Thomson, who discovered electrons",
+      "en": "Reflections on the work of J. J. Thomson, who discovered electrons",
+      "summary_zh": "来源英文简讯：Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in",
+      "summary_en": "Publisher teaser: Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/first-all-white-adult-panda-spotted-wild",
+      "zh": "First all-white adult panda spotted in wild",
+      "en": "First all-white adult panda spotted in wild",
+      "summary_zh": "来源英文简讯：Genetic mutation that causes albinism may be more common than thought",
+      "summary_en": "Publisher teaser: Genetic mutation that causes albinism may be more common than thought",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04108-6",
+      "zh": "Daily briefing: What we learnt at the biggest AI conference in the world",
+      "en": "Daily briefing: What we learnt at the biggest AI conference in the world",
+      "summary_zh": "来源英文简讯：Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS,",
+      "summary_en": "Publisher teaser: Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS,",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04090-z",
+      "zh": "Is mathematics solved? How AI took over a field in four years",
+      "en": "Is mathematics solved? How AI took over a field in four years",
+      "summary_zh": "来源英文简讯：And why it might be coming for your discipline next.",
+      "summary_en": "Publisher teaser: And why it might be coming for your discipline next.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04079-8",
+      "zh": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+      "en": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+      "summary_zh": "来源英文简讯：The firm's latest papers claim to solve famous problems in number theory using connections to computer",
+      "summary_en": "Publisher teaser: The firm's latest papers claim to solve famous problems in number theory using connections to computer",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-14",
       "source": "Nature",
@@ -45,6 +205,16 @@
       "en": "Eat, shoot or leave: how should we handle invasive species?",
       "summary_zh": "来源英文简讯：Academics and activists have long debated whether and how to prevent non-native plants and",
       "summary_en": "Publisher teaser: Academics and activists have long debated whether and how to prevent non-native plants and",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04033-8",
+      "zh": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+      "en": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+      "summary_zh": "来源英文简讯：Loss of the measles-free status for the United States must be a turning",
+      "summary_en": "Publisher teaser: Loss of the measles-free status for the United States must be a turning",
       "rss_preview": true
     },
     {
@@ -135,6 +305,16 @@
       "en": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
       "summary_zh": "来源英文简讯：Unusual find in naturally layered rock could give researchers a",
       "summary_en": "Publisher teaser: Unusual find in naturally layered rock could give researchers a",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04081-0",
+      "zh": "Daily briefing: How immortal jellyfish wind back the clock",
+      "en": "Daily briefing: How immortal jellyfish wind back the clock",
+      "summary_zh": "来源英文简讯：Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals. Plus,",
+      "summary_en": "Publisher teaser: Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals. Plus,",
       "rss_preview": true
     },
     {
@@ -275,6 +455,16 @@
       "en": "Can injections of mitochondria combat aging and disease? Bold idea faces skepticism",
       "summary_zh": "来源英文简讯：As transplants of cells’ energy generators draw investment and human trials, some",
       "summary_en": "Publisher teaser: As transplants of cells’ energy generators draw investment and human trials, some",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04067-y",
+      "zh": "Daily briefing: A map of the Milky Way’s ‘superbubbles’",
+      "en": "Daily briefing: A map of the Milky Way’s ‘superbubbles’",
+      "summary_zh": "来源英文简讯：A new chart helps to explain why gas and dust in our Galaxy fragment into",
+      "summary_en": "Publisher teaser: A new chart helps to explain why gas and dust in our Galaxy fragment into",
       "rss_preview": true
     },
     {
