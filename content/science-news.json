@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-16T04:18:47.548803+08:00",
+  "checked_at": "2026-12-16T20:21:40.272105+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 56
+      "matching_items": 59
     },
     "Science": {
       "ok": true,
@@ -18,6 +18,76 @@
   "summary_mode": "rss_preview",
   "items": [
     {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04035-6",
+      "zh": "The UN is in turmoil — here’s how that could harm science",
+      "en": "The UN is in turmoil — here’s how that could harm science",
+      "summary_zh": "来源英文简讯：As the United Nations struggles to choose its next leader, researchers fear",
+      "summary_en": "Publisher teaser: As the United Nations struggles to choose its next leader, researchers fear",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04032-9",
+      "zh": "How the oil crisis is reshaping the electric-vehicle transition",
+      "en": "How the oil crisis is reshaping the electric-vehicle transition",
+      "summary_zh": "来源英文简讯：Technology has made rapid electrification possible, but political and industrial choices being made now will",
+      "summary_en": "Publisher teaser: Technology has made rapid electrification possible, but political and industrial choices being made now will",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03982-4",
+      "zh": "The UN loses a science-focused leader at a time of peril",
+      "en": "The UN loses a science-focused leader at a time of peril",
+      "summary_zh": "来源英文简讯：António Guterres, who championed climate action and other Sustainable Development Goals, will leave",
+      "summary_en": "Publisher teaser: António Guterres, who championed climate action and other Sustainable Development Goals, will leave",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study",
+      "zh": "Neural mechanism for hot flashes pinned down in mouse study",
+      "en": "Neural mechanism for hot flashes pinned down in mouse study",
+      "summary_zh": "来源英文简讯：Researchers uncovered an unexpected tug of war between brain systems that control blood vessels",
+      "summary_en": "Publisher teaser: Researchers uncovered an unexpected tug of war between brain systems that control blood vessels",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death",
+      "zh": "Nature retracts Chinese gene-editing paper linked to girl’s death",
+      "en": "Nature retracts Chinese gene-editing paper linked to girl’s death",
+      "summary_zh": "来源英文简讯：Journal cited data inconsistencies and concerns over the animal experiments that led to controversial clinical",
+      "summary_en": "Publisher teaser: Journal cited data inconsistencies and concerns over the animal experiments that led to controversial clinical",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/naked-mole-rats-can-breathe-through-their-skin",
+      "zh": "Naked mole rats can breathe through their skin",
+      "en": "Naked mole rats can breathe through their skin",
+      "summary_zh": "来源英文简讯：In laboratory experiments, oddball rodents pull off a feat normally associated with amphibians",
+      "summary_en": "Publisher teaser: In laboratory experiments, oddball rodents pull off a feat normally associated with amphibians",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion",
+      "zh": "Evidence that we age in ‘bursts’ may be a statistical illusion",
+      "en": "Evidence that we age in ‘bursts’ may be a statistical illusion",
+      "summary_zh": "来源英文简讯：Critics are poking holes in high-profile claims based on age-related changes in blood",
+      "summary_en": "Publisher teaser: Critics are poking holes in high-profile claims based on age-related changes in blood",
+      "rss_preview": true
+    },
+    {
       "date": "2026-12-15",
       "source": "Science",
       "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
@@ -25,6 +95,16 @@
       "en": "Earth’s ancient magnetic field was nearly as strong as today’s",
       "summary_zh": "来源英文简讯：New technique casts doubt on past measures of ancient field strength",
       "summary_en": "Publisher teaser: New technique casts doubt on past measures of ancient field strength",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early",
+      "zh": "In China, a neuroscientist is on a quest to spot dyslexia early",
+      "en": "In China, a neuroscientist is on a quest to spot dyslexia early",
+      "summary_zh": "来源英文简讯：Li Hai Tan studies how the reading disorder manifests differently in Chinese—and",
+      "summary_en": "Publisher teaser: Li Hai Tan studies how the reading disorder manifests differently in Chinese—and",
       "rss_preview": true
     },
     {
