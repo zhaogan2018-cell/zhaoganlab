@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-17T15:16:40.619559+08:00",
+  "checked_at": "2026-12-17T23:48:04.466474+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 38
+      "matching_items": 39
     },
     "Science": {
       "ok": true,
@@ -23,8 +23,18 @@
       "url": "https://www.nature.com/articles/d41586-026-04134-4",
       "zh": "Gene-editing animal study retracted following death of child",
       "en": "Gene-editing animal study retracted following death of child",
-      "summary_zh": "来源英文简讯：Authors of animal study failed to mention that they gave the therapy to a girl in",
-      "summary_en": "Publisher teaser: Authors of animal study failed to mention that they gave the therapy to a girl in",
+      "summary_zh": "来源英文简讯：The researchers failed to mention that they had given the therapy to a girl in China,",
+      "summary_en": "Publisher teaser: The researchers failed to mention that they had given the therapy to a girl in China,",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04116-6",
+      "zh": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "en": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "summary_zh": "来源英文简讯：Large-scale, AI-powered searches have raised concerns about both the integrity of",
+      "summary_en": "Publisher teaser: Large-scale, AI-powered searches have raised concerns about both the integrity of",
       "rss_preview": true
     },
     {
@@ -35,6 +45,36 @@
       "en": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
       "summary_zh": "来源英文简讯：Obese mice that were given a natural molecule reduced their food intake",
       "summary_en": "Publisher teaser: Obese mice that were given a natural molecule reduced their food intake",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03975-3",
+      "zh": "Science in 2027: the discoveries to watch for in the coming year",
+      "en": "Science in 2027: the discoveries to watch for in the coming year",
+      "summary_zh": "来源英文简讯：AI advances, groundbreaking drugs and another solar eclipse are among the developments",
+      "summary_en": "Publisher teaser: AI advances, groundbreaking drugs and another solar eclipse are among the developments",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03873-8",
+      "zh": "What does Jason Arday’s death mean for sociology?",
+      "en": "What does Jason Arday’s death mean for sociology?",
+      "summary_zh": "来源英文简讯：Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should",
+      "summary_en": "Publisher teaser: Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03860-z",
+      "zh": "Retinas, robots and rainforests: experts explain a year of remarkable science",
+      "en": "Retinas, robots and rainforests: experts explain a year of remarkable science",
+      "summary_zh": "来源英文简讯：Highlights from News & Views published in 2026.",
+      "summary_en": "Publisher teaser: Highlights from News & Views published in 2026.",
       "rss_preview": true
     },
     {
