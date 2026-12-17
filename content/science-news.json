@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-16T20:21:40.272105+08:00",
+  "checked_at": "2026-12-17T15:16:40.619559+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 59
+      "matching_items": 38
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,186 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04134-4",
+      "zh": "Gene-editing animal study retracted following death of child",
+      "en": "Gene-editing animal study retracted following death of child",
+      "summary_zh": "来源英文简讯：Authors of animal study failed to mention that they gave the therapy to a girl in",
+      "summary_en": "Publisher teaser: Authors of animal study failed to mention that they gave the therapy to a girl in",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04072-1",
+      "zh": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+      "en": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+      "summary_zh": "来源英文简讯：Obese mice that were given a natural molecule reduced their food intake",
+      "summary_en": "Publisher teaser: Obese mice that were given a natural molecule reduced their food intake",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/our-favorite-online-news-stories-2026",
+      "zh": "Our favorite online news stories of 2026",
+      "en": "Our favorite online news stories of 2026",
+      "summary_zh": "来源英文简讯：A countdown of quirky and compelling articles that resonated with our readers and staff",
+      "summary_en": "Publisher teaser: A countdown of quirky and compelling articles that resonated with our readers and staff",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
+      "zh": "OpenAI Foundation emerges as a major funder of biomedical research",
+      "en": "OpenAI Foundation emerges as a major funder of biomedical research",
+      "summary_zh": "来源英文简讯：With an estimated $160 billion in assets, the new philanthropy announces $200 million in",
+      "summary_en": "Publisher teaser: With an estimated $160 billion in assets, the new philanthropy announces $200 million in",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers",
+      "zh": "Human pathogen takes ‘violent’ approach to invading our cellular command centers",
+      "en": "Human pathogen takes ‘violent’ approach to invading our cellular command centers",
+      "summary_zh": "来源英文简讯：Bacterium physically forces its way into the nucleus, offering insights into peculiar microbial",
+      "summary_en": "Publisher teaser: Bacterium physically forces its way into the nucleus, offering insights into peculiar microbial",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
+      "zh": "Cryptographers sound alarm as AI firms limit access to frontier models",
+      "en": "Cryptographers sound alarm as AI firms limit access to frontier models",
+      "summary_zh": "来源英文简讯：Open letter calls on companies to remove barriers to encryption research",
+      "summary_en": "Publisher teaser: Open letter calls on companies to remove barriers to encryption research",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
+      "zh": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
+      "en": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
+      "summary_zh": "来源英文简讯：Dams, canals, and more helped ancient people survive and thrive amid extreme weather",
+      "summary_en": "Publisher teaser: Dams, canals, and more helped ancient people survive and thrive amid extreme weather",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04137-1",
+      "zh": "Europe embarks on human spaceflight programme in ‘historic’ move",
+      "en": "Europe embarks on human spaceflight programme in ‘historic’ move",
+      "summary_zh": "来源英文简讯：Europe depends heavily on NASA to fly astronauts to space — now it has decided",
+      "summary_en": "Publisher teaser: Europe depends heavily on NASA to fly astronauts to space — now it has decided",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04111-x",
+      "zh": "3D printing goes metal: the advance that could show up in your next smartphone or watch",
+      "en": "3D printing goes metal: the advance that could show up in your next smartphone or watch",
+      "summary_zh": "来源英文简讯：Research shows how it is now possible to",
+      "summary_en": "Publisher teaser: Research shows how it is now possible to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04104-w",
+      "zh": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
+      "en": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
+      "summary_zh": "来源英文简讯：The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria.",
+      "summary_en": "Publisher teaser: The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04102-y",
+      "zh": "Superconductors achieve temperature milestone after decades",
+      "en": "Superconductors achieve temperature milestone after decades",
+      "summary_zh": "来源英文简讯：Three groups report a material that carries resistance-free electrical currents around water’s freezing point — but only under",
+      "summary_en": "Publisher teaser: Three groups report a material that carries resistance-free electrical currents around water’s freezing point — but only under",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04076-x",
+      "zh": "Tyres on the road going round and round darken distant ice and snow",
+      "en": "Tyres on the road going round and round darken distant ice and snow",
+      "summary_zh": "来源英文简讯：Particles created by tyre wear reduce ice reflectivity in the Alps,",
+      "summary_en": "Publisher teaser: Particles created by tyre wear reduce ice reflectivity in the Alps,",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04075-y",
+      "zh": "Light from a lonely planet hints at a trio of exomoons",
+      "en": "Light from a lonely planet hints at a trio of exomoons",
+      "summary_zh": "来源英文简讯：Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
+      "summary_en": "Publisher teaser: Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04074-z",
+      "zh": "Old blood stem cells act young again after a course of a natural peptide",
+      "en": "Old blood stem cells act young again after a course of a natural peptide",
+      "summary_zh": "来源英文简讯：A molecule made by pain-sensing nerves restores youthful function in",
+      "summary_en": "Publisher teaser: A molecule made by pain-sensing nerves restores youthful function in",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04052-5",
+      "zh": "The moon’s errant thief",
+      "en": "The moon’s errant thief",
+      "summary_zh": "来源英文简讯：A rare gift.",
+      "summary_en": "Publisher teaser: A rare gift.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04047-2",
+      "zh": "Why science needs a new deal with technology companies",
+      "en": "Why science needs a new deal with technology companies",
+      "summary_zh": "来源英文简讯：As research partnerships between academia and social media platforms expand to include AI firms, scientists",
+      "summary_en": "Publisher teaser: As research partnerships between academia and social media platforms expand to include AI firms, scientists",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04044-5",
+      "zh": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+      "en": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+      "summary_zh": "来源英文简讯：Conscious or not, artificial-intelligence models could come to view some",
+      "summary_en": "Publisher teaser: Conscious or not, artificial-intelligence models could come to view some",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04043-6",
+      "zh": "Why we need a science of selection",
+      "en": "Why we need a science of selection",
+      "summary_zh": "来源英文简讯：In a world in which almost anything seems possible, people need to learn how to make the",
+      "summary_en": "Publisher teaser: In a world in which almost anything seems possible, people need to learn how to make the",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-16",
       "source": "Nature",
@@ -45,6 +225,96 @@
       "en": "The UN loses a science-focused leader at a time of peril",
       "summary_zh": "来源英文简讯：António Guterres, who championed climate action and other Sustainable Development Goals, will leave",
       "summary_en": "Publisher teaser: António Guterres, who championed climate action and other Sustainable Development Goals, will leave",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03981-5",
+      "zh": "How 3D printing could reduce humanity’s ‘material footprint’",
+      "en": "How 3D printing could reduce humanity’s ‘material footprint’",
+      "summary_zh": "来源英文简讯：Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste",
+      "summary_en": "Publisher teaser: Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03955-7",
+      "zh": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+      "en": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+      "summary_zh": "来源英文简讯：Individuals with loss of the SHANK3 gene have severe autism",
+      "summary_en": "Publisher teaser: Individuals with loss of the SHANK3 gene have severe autism",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03936-w",
+      "zh": "A mysterious mutational signature in humans arises from resolving DNA damage",
+      "en": "A mysterious mutational signature in humans arises from resolving DNA damage",
+      "summary_zh": "来源英文简讯：A mathematical model of mutation formation has been developed and its predictions tested",
+      "summary_en": "Publisher teaser: A mathematical model of mutation formation has been developed and its predictions tested",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03861-y",
+      "zh": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+      "en": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+      "summary_zh": "来源英文简讯：Three papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions.",
+      "summary_en": "Publisher teaser: Three papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03857-8",
+      "zh": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+      "en": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+      "summary_zh": "来源英文简讯：Space-based telescope observations of Earth have identified the telltale glint of its",
+      "summary_en": "Publisher teaser: Space-based telescope observations of Earth have identified the telltale glint of its",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03856-9",
+      "zh": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
+      "en": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
+      "summary_zh": "来源英文简讯：The deep ocean is a sink for heat and carbon",
+      "summary_en": "Publisher teaser: The deep ocean is a sink for heat and carbon",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03701-z",
+      "zh": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
+      "en": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
+      "summary_zh": "来源英文简讯：The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives.",
+      "summary_en": "Publisher teaser: The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03690-z",
+      "zh": "An atlas of connections in the mouse brain at a single-neuron resolution",
+      "en": "An atlas of connections in the mouse brain at a single-neuron resolution",
+      "summary_zh": "来源英文简讯：A set of papers report brain-wide maps of neuronal connectivity in unprecedented",
+      "summary_en": "Publisher teaser: A set of papers report brain-wide maps of neuronal connectivity in unprecedented",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03687-8",
+      "zh": "Electron ‘ripples’ used to image altermagnetism",
+      "en": "Electron ‘ripples’ used to image altermagnetism",
+      "summary_zh": "来源英文简讯：The magnetic structure of altermagnets, the unusual qualities of which make them attractive for controlling electrons, have been",
+      "summary_en": "Publisher teaser: The magnetic structure of altermagnets, the unusual qualities of which make them attractive for controlling electrons, have been",
       "rss_preview": true
     },
     {
@@ -125,6 +395,16 @@
       "en": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
       "summary_zh": "来源英文简讯：Bulk of projects now recommended for funding had been discarded",
       "summary_en": "Publisher teaser: Bulk of projects now recommended for funding had been discarded",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04131-7",
+      "zh": "Daily Briefing: Deep-sea snails decorate themselves to their own tastes",
+      "en": "Daily Briefing: Deep-sea snails decorate themselves to their own tastes",
+      "summary_zh": "来源英文简讯：Snail species are choosy with their shell adornments. Plus, the ‘alien genius’ of OpenAI’s",
+      "summary_en": "Publisher teaser: Snail species are choosy with their shell adornments. Plus, the ‘alien genius’ of OpenAI’s",
       "rss_preview": true
     },
     {
