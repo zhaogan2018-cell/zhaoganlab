@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-18T14:33:02.328873+08:00",
+  "checked_at": "2026-12-18T23:44:57.881869+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 40
+      "matching_items": 41
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,56 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-18",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04144-2",
+      "zh": "Speed up retractions — or slow down publication",
+      "en": "Speed up retractions — or slow down publication",
+      "summary_zh": "来源英文简讯：Journals are quick to promise rapid publication times. What if they had to do the same",
+      "summary_en": "Publisher teaser: Journals are quick to promise rapid publication times. What if they had to do the same",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8",
+      "zh": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "en": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "summary_zh": "来源英文简讯：The inclusion of watermarking or random characters can change the accuracy of model outputs.",
+      "summary_en": "Publisher teaser: The inclusion of watermarking or random characters can change the accuracy of model outputs.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04094-9",
+      "zh": "The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere",
+      "en": "The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere",
+      "summary_zh": "来源英文简讯：Hot and dry conditions are weakening ecosystems’ ability to",
+      "summary_en": "Publisher teaser: Hot and dry conditions are weakening ecosystems’ ability to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04091-y",
+      "zh": "The nostalgia trap",
+      "en": "The nostalgia trap",
+      "summary_zh": "来源英文简讯：Better by design.",
+      "summary_en": "Publisher teaser: Better by design.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03778-6",
+      "zh": "Developing your grant-proposal playbook",
+      "en": "Developing your grant-proposal playbook",
+      "summary_zh": "来源英文简讯：Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
+      "summary_en": "Publisher teaser: Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-17",
       "source": "Science",
@@ -53,8 +103,8 @@
       "url": "https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides",
       "zh": "Meet the scientists checking the health claims for RFK’s favorite peptides",
       "en": "Meet the scientists checking the health claims for RFK’s favorite peptides",
-      "summary_zh": "来源英文简讯：Researchers have faced funding challenges, skepticism, and questionable suppliers—“I’ve got a guy”",
-      "summary_en": "Publisher teaser: Researchers have faced funding challenges, skepticism, and questionable suppliers—“I’ve got a guy”",
+      "summary_zh": "来源英文简讯：Researchers have faced funding challenges, skepticism from colleagues, and questionable peptide suppliers—“I’ve got",
+      "summary_en": "Publisher teaser: Researchers have faced funding challenges, skepticism from colleagues, and questionable peptide suppliers—“I’ve got",
       "rss_preview": true
     },
     {
@@ -65,6 +115,16 @@
       "en": "Science ’s 2026 Breakthrough of the Year: AI transforms math",
       "summary_zh": "来源英文简讯：Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned",
       "summary_en": "Publisher teaser: Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04168-8",
+      "zh": "Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample",
+      "en": "Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample",
+      "summary_zh": "来源英文简讯：An oddly shaped molecule targets the bacterium that causes tuberculosis. Plus, a milestone in",
+      "summary_en": "Publisher teaser: An oddly shaped molecule targets the bacterium that causes tuberculosis. Plus, a milestone in",
       "rss_preview": true
     },
     {
@@ -230,11 +290,21 @@
     {
       "date": "2026-12-16",
       "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04159-9",
+      "zh": "Daily briefing: What’s holding back CRISPR?",
+      "en": "Daily briefing: What’s holding back CRISPR?",
+      "summary_zh": "来源英文简讯：The technology has the potential to transform medicine — so why hasn’t it? Plus, Europe wants to launch",
+      "summary_en": "Publisher teaser: The technology has the potential to transform medicine — so why hasn’t it? Plus, Europe wants to launch",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-16",
+      "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-04137-1",
       "zh": "Europe embarks on human spaceflight programme in ‘historic’ move",
       "en": "Europe embarks on human spaceflight programme in ‘historic’ move",
-      "summary_zh": "来源英文简讯：Europe depends heavily on NASA to fly astronauts to space — now it has decided",
-      "summary_en": "Publisher teaser: Europe depends heavily on NASA to fly astronauts to space — now it has decided",
+      "summary_zh": "来源英文简讯：The region depends heavily on NASA to fly astronauts to space — now it has",
+      "summary_en": "Publisher teaser: The region depends heavily on NASA to fly astronauts to space — now it has",
       "rss_preview": true
     },
     {
