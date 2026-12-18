@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-17T23:48:04.466474+08:00",
+  "checked_at": "2026-12-18T14:33:02.328873+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 39
+      "matching_items": 40
     },
     "Science": {
       "ok": true,
@@ -19,12 +19,92 @@
   "items": [
     {
       "date": "2026-12-17",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients",
+      "zh": "U.S. company moves to fix sickle cell disease mutations directly in patients",
+      "en": "U.S. company moves to fix sickle cell disease mutations directly in patients",
+      "summary_zh": "来源英文简讯：Tessera’s proposed clinical trial would test in vivo gene-editing method that could",
+      "summary_en": "Publisher teaser: Tessera’s proposed clinical trial would test in vivo gene-editing method that could",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/these-giant-sail-backed-dinosaurs-bit-each-other-face",
+      "zh": "These giant, sail-backed dinosaurs bit each other on the face",
+      "en": "These giant, sail-backed dinosaurs bit each other on the face",
+      "summary_zh": "来源英文简讯：Battle-scarred Spinosaurus bone hints at aggressive behavior over territory or mates",
+      "summary_en": "Publisher teaser: Battle-scarred Spinosaurus bone hints at aggressive behavior over territory or mates",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people",
+      "zh": "New brain-stimulation approach could create richer visual experiences for blind people",
+      "en": "New brain-stimulation approach could create richer visual experiences for blind people",
+      "summary_zh": "来源英文简讯：Experiments that produce hallucinations in monkeys pave the way for first human tests",
+      "summary_en": "Publisher teaser: Experiments that produce hallucinations in monkeys pave the way for first human tests",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides",
+      "zh": "Meet the scientists checking the health claims for RFK’s favorite peptides",
+      "en": "Meet the scientists checking the health claims for RFK’s favorite peptides",
+      "summary_zh": "来源英文简讯：Researchers have faced funding challenges, skepticism, and questionable suppliers—“I’ve got a guy”",
+      "summary_en": "Publisher teaser: Researchers have faced funding challenges, skepticism, and questionable suppliers—“I’ve got a guy”",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/breakthrough-2026",
+      "zh": "Science ’s 2026 Breakthrough of the Year: AI transforms math",
+      "en": "Science ’s 2026 Breakthrough of the Year: AI transforms math",
+      "summary_zh": "来源英文简讯：Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned",
+      "summary_en": "Publisher teaser: Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04158-w",
+      "zh": "This Moon rock could be long-sought piece of lunar mantle",
+      "en": "This Moon rock could be long-sought piece of lunar mantle",
+      "summary_zh": "来源英文简讯：The rock, observed by a Japanese lander, could help scientists to determine how the",
+      "summary_en": "Publisher teaser: The rock, observed by a Japanese lander, could help scientists to determine how the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y",
+      "zh": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+      "en": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+      "summary_zh": "来源英文简讯：Conjectures are AI-generated insights supported by computational evidence but",
+      "summary_en": "Publisher teaser: Conjectures are AI-generated insights supported by computational evidence but",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
       "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-04134-4",
       "zh": "Gene-editing animal study retracted following death of child",
       "en": "Gene-editing animal study retracted following death of child",
       "summary_zh": "来源英文简讯：The researchers failed to mention that they had given the therapy to a girl in China,",
       "summary_en": "Publisher teaser: The researchers failed to mention that they had given the therapy to a girl in China,",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04132-6",
+      "zh": "Naked mole rats can breathe through their skin",
+      "en": "Naked mole rats can breathe through their skin",
+      "summary_zh": "来源英文简讯：A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which",
+      "summary_en": "Publisher teaser: A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which",
       "rss_preview": true
     },
     {
@@ -45,6 +125,26 @@
       "en": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
       "summary_zh": "来源英文简讯：Obese mice that were given a natural molecule reduced their food intake",
       "summary_en": "Publisher teaser: Obese mice that were given a natural molecule reduced their food intake",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04053-4",
+      "zh": "Scientists vow to protect academic freedom after far-right win in Germany",
+      "en": "Scientists vow to protect academic freedom after far-right win in Germany",
+      "summary_zh": "来源英文简讯：Researchers warn that the Alternative for Germany party’s plans for universities and research",
+      "summary_en": "Publisher teaser: Researchers warn that the Alternative for Germany party’s plans for universities and research",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04022-x",
+      "zh": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "en": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "summary_zh": "来源英文简讯：Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.",
+      "summary_en": "Publisher teaser: Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.",
       "rss_preview": true
     },
     {
