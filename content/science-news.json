@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-18T23:44:57.881869+08:00",
+  "checked_at": "2026-12-19T14:10:46.256602+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 41
+      "matching_items": 45
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,86 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-18",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves",
+      "zh": "UV light reveals a hidden glowing world in fossil leaves",
+      "en": "UV light reveals a hidden glowing world in fossil leaves",
+      "summary_zh": "来源英文简讯：A simple technique could allow paleobotanists to study previously inaccessible fossil leaf data",
+      "summary_en": "Publisher teaser: A simple technique could allow paleobotanists to study previously inaccessible fossil leaf data",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+      "zh": "Scientists discover entire family of weird particles called tetraquarks",
+      "en": "Scientists discover entire family of weird particles called tetraquarks",
+      "summary_zh": "来源英文简讯：Yet exact nature of odd particles remains murky, some theorists say",
+      "summary_en": "Publisher teaser: Yet exact nature of odd particles remains murky, some theorists say",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+      "zh": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "en": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "summary_zh": "来源英文简讯：LittleLearner suggests initial training constrains how much an",
+      "summary_en": "Publisher teaser: LittleLearner suggests initial training constrains how much an",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer",
+      "zh": "PET scans can detect ‘zombie’ cells linked to aging and cancer",
+      "en": "PET scans can detect ‘zombie’ cells linked to aging and cancer",
+      "summary_zh": "来源英文简讯：For the first time, researchers use imaging technology to visualize senescent cells in",
+      "summary_en": "Publisher teaser: For the first time, researchers use imaging technology to visualize senescent cells in",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+      "zh": "A mischievous mathematician creates physical objects that defy intuition",
+      "en": "A mischievous mathematician creates physical objects that defy intuition",
+      "summary_zh": "来源英文简讯：In coaxing symmetric shapes to behave bizarrely, Gábor Domokos hopes to show math’s beauty in",
+      "summary_en": "Publisher teaser: In coaxing symmetric shapes to behave bizarrely, Gábor Domokos hopes to show math’s beauty in",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
+      "zh": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
+      "en": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
+      "summary_zh": "来源英文简讯：Winding artificial river will allow fish to pass through a century-old",
+      "summary_en": "Publisher teaser: Winding artificial river will allow fish to pass through a century-old",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "zh": "Briefing Chat: What's in store for AI in 2027?",
+      "en": "Briefing Chat: What's in store for AI in 2027?",
+      "summary_zh": "来源英文简讯：We hear what scientists at the NeurIPS AI conference think the next year holds.",
+      "summary_en": "Publisher teaser: We hear what scientists at the NeurIPS AI conference think the next year holds.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04162-0",
+      "zh": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+      "en": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+      "summary_zh": "来源英文简讯：Stone tools indicate that a population lived",
+      "summary_en": "Publisher teaser: Stone tools indicate that a population lived",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-18",
       "source": "Nature",
@@ -55,6 +135,26 @@
       "en": "The nostalgia trap",
       "summary_zh": "来源英文简讯：Better by design.",
       "summary_en": "Publisher teaser: Better by design.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04073-0",
+      "zh": "The setbacks that catapulted these 14 scientists to career success",
+      "en": "The setbacks that catapulted these 14 scientists to career success",
+      "summary_zh": "来源英文简讯：Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list",
+      "summary_en": "Publisher teaser: Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03912-4",
+      "zh": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+      "en": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+      "summary_zh": "来源英文简讯：Funding programmes designed to rescue excellent research that misses out on grants",
+      "summary_en": "Publisher teaser: Funding programmes designed to rescue excellent research that misses out on grants",
       "rss_preview": true
     },
     {
@@ -173,8 +273,8 @@
       "url": "https://www.nature.com/articles/d41586-026-04116-6",
       "zh": "AI flags hundreds of papers with data seemingly created by random number generators",
       "en": "AI flags hundreds of papers with data seemingly created by random number generators",
-      "summary_zh": "来源英文简讯：Large-scale, AI-powered searches have raised concerns about both the integrity of",
-      "summary_en": "Publisher teaser: Large-scale, AI-powered searches have raised concerns about both the integrity of",
+      "summary_zh": "来源英文简讯：Large-scale, AI-powered literature searches have raised concerns about both the integrity",
+      "summary_en": "Publisher teaser: Large-scale, AI-powered literature searches have raised concerns about both the integrity",
       "rss_preview": true
     },
     {
