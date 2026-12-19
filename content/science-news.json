@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-19T14:10:46.256602+08:00",
+  "checked_at": "2026-12-19T22:58:41.074067+08:00",
   "sources": {
     "Nature": {
       "ok": true,
@@ -243,8 +243,8 @@
       "url": "https://www.nature.com/articles/d41586-026-04156-y",
       "zh": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
       "en": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
-      "summary_zh": "来源英文简讯：Conjectures are AI-generated insights supported by computational evidence but",
-      "summary_en": "Publisher teaser: Conjectures are AI-generated insights supported by computational evidence but",
+      "summary_zh": "来源英文简讯：Conjectures are AI-generated insights supported by computational evidence that",
+      "summary_en": "Publisher teaser: Conjectures are AI-generated insights supported by computational evidence that",
       "rss_preview": true
     },
     {
