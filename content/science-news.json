@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-19T22:58:41.074067+08:00",
+  "checked_at": "2026-12-20T14:16:50.561678+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 45
+      "matching_items": 46
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,16 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-19",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04164-y",
+      "zh": "100 Years of Attenborough: a festive song by Nature",
+      "en": "100 Years of Attenborough: a festive song by Nature",
+      "summary_zh": "来源英文简讯：To celebrate the 100th birthday of David Attenborough, this science song showcases the many things",
+      "summary_en": "Publisher teaser: To celebrate the 100th birthday of David Attenborough, this science song showcases the many things",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-18",
       "source": "Science",
