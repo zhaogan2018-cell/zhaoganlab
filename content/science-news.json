@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-21T15:14:57.880612+08:00",
+  "checked_at": "2026-12-22T02:55:12.507630+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 46
+      "matching_items": 52
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,86 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-21",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/move-over-oysters-nautiluses-can-make-pearls-too",
+      "zh": "Move over, oysters: Nautiluses can make pearls, too",
+      "en": "Move over, oysters: Nautiluses can make pearls, too",
+      "summary_zh": "来源英文简讯：Crime scene techniques confirm long-standing rumors that the world’s only shelled cephalopod can create pearls",
+      "summary_en": "Publisher teaser: Crime scene techniques confirm long-standing rumors that the world’s only shelled cephalopod can create pearls",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was",
+      "zh": "Judge restores energy grants to University of California after finding termination was politically motivated",
+      "en": "Judge restores energy grants to University of California after finding termination was politically motivated",
+      "summary_zh": "来源英文简讯：Trump administration violated U.S. Constitution by punishing only “blue state”",
+      "summary_en": "Publisher teaser: Trump administration violated U.S. Constitution by punishing only “blue state”",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04166-w",
+      "zh": "Rest Ye Merry, Scientists: a song for this year's science news",
+      "en": "Rest Ye Merry, Scientists: a song for this year's science news",
+      "summary_zh": "来源英文简讯：A scientific year in review, carol-style.",
+      "summary_en": "Publisher teaser: A scientific year in review, carol-style.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04135-3",
+      "zh": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
+      "en": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
+      "summary_zh": "来源英文简讯：Those who participate in trials of cell and gene therapies — especially children",
+      "summary_en": "Publisher teaser: Those who participate in trials of cell and gene therapies — especially children",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04133-5",
+      "zh": "US NSF pushes for fast-track PhDs for science students",
+      "en": "US NSF pushes for fast-track PhDs for science students",
+      "summary_zh": "来源英文简讯：The National Science Foundation wants students to enter the workforce faster — but critics question",
+      "summary_en": "Publisher teaser: The National Science Foundation wants students to enter the workforce faster — but critics question",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04045-4",
+      "zh": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "en": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "summary_zh": "来源英文简讯：AI’s effect on societies is a cause for concern. But technologies can also",
+      "summary_en": "Publisher teaser: AI’s effect on societies is a cause for concern. But technologies can also",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03968-2",
+      "zh": "How to spot the career wins sitting in your inbox",
+      "en": "How to spot the career wins sitting in your inbox",
+      "summary_zh": "来源英文简讯：Evidence of your achievements can easily get buried in your e-mails. Here’s how to",
+      "summary_en": "Publisher teaser: Evidence of your achievements can easily get buried in your e-mails. Here’s how to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03477-2",
+      "zh": "Microbe mug shots: what drawing cartoons taught me about communicating science",
+      "en": "Microbe mug shots: what drawing cartoons taught me about communicating science",
+      "summary_zh": "来源英文简讯：Marta Tufet used her decades of experience in global health to make illustrations",
+      "summary_en": "Publisher teaser: Marta Tufet used her decades of experience in global health to make illustrations",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-19",
       "source": "Nature",
@@ -283,8 +363,8 @@
       "url": "https://www.nature.com/articles/d41586-026-04116-6",
       "zh": "AI flags hundreds of papers with data seemingly created by random number generators",
       "en": "AI flags hundreds of papers with data seemingly created by random number generators",
-      "summary_zh": "来源英文简讯：Large-scale, AI-powered literature searches have raised concerns about both the integrity",
-      "summary_en": "Publisher teaser: Large-scale, AI-powered literature searches have raised concerns about both the integrity",
+      "summary_zh": "来源英文简讯：Large-scale literature searches powered by artificial intelligence have raised concerns about",
+      "summary_en": "Publisher teaser: Large-scale literature searches powered by artificial intelligence have raised concerns about",
       "rss_preview": true
     },
     {
