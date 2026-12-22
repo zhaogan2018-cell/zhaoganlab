@@ -293,10 +293,10 @@
     "description_en": "Cross-study single-cell expression; search lung and disease.",
     "checked": "2026-11-08",
     "last_checked": "2026-12-22",
-    "http_status": 500,
+    "http_status": 200,
     "active": true,
-    "consecutive_failures": 1,
-    "health": "unreachable",
+    "consecutive_failures": 0,
+    "health": "reachable",
     "resolved_url": "https://www.ebi.ac.uk/gxa/sc/home"
   },
   {

@@ -98,7 +98,7 @@
     },
     {
       "name": "EMBL-EBI Single Cell Expression Atlas",
-      "status": 500,
+      "status": 200,
       "active": true
     },
     {

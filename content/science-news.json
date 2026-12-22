@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-22T15:31:22.831832+08:00",
+  "checked_at": "2026-12-23T00:43:39.562158+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 53
+      "matching_items": 60
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,86 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-22",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "zh": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "en": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "summary_zh": "来源英文简讯：Successive governments dropped the ball on vaccination, leaving millions unprotected",
+      "summary_en": "Publisher teaser: Successive governments dropped the ball on vaccination, leaving millions unprotected",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04185-7",
+      "zh": "What is the function of consciousness? The answer could shape AI",
+      "en": "What is the function of consciousness? The answer could shape AI",
+      "summary_zh": "来源英文简讯：What is the function of consciousness? The answer could shape AI",
+      "summary_en": "Publisher teaser: What is the function of consciousness? The answer could shape AI",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04184-8",
+      "zh": "Journals mustn’t penalize authors who use AI for language support",
+      "en": "Journals mustn’t penalize authors who use AI for language support",
+      "summary_zh": "来源英文简讯：Journals mustn’t penalize authors who use AI for language support",
+      "summary_en": "Publisher teaser: Journals mustn’t penalize authors who use AI for language support",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04183-9",
+      "zh": "Scientific responsibility does not end at publication",
+      "en": "Scientific responsibility does not end at publication",
+      "summary_zh": "来源英文简讯：Scientific responsibility does not end at publication",
+      "summary_en": "Publisher teaser: Scientific responsibility does not end at publication",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04182-w",
+      "zh": "Job satisfaction trends need a closer look",
+      "en": "Job satisfaction trends need a closer look",
+      "summary_zh": "来源英文简讯：Job satisfaction trends need a closer look",
+      "summary_en": "Publisher teaser: Job satisfaction trends need a closer look",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04097-6",
+      "zh": "Fixing a hole in vertebrate evolution",
+      "en": "Fixing a hole in vertebrate evolution",
+      "summary_zh": "来源英文简讯：The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved",
+      "summary_en": "Publisher teaser: The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03980-6",
+      "zh": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+      "en": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+      "summary_zh": "来源英文简讯：Advanced AI models have transformed mathematics. As AI firms extend their focus to",
+      "summary_en": "Publisher teaser: Advanced AI models have transformed mathematics. As AI firms extend their focus to",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03729-1",
+      "zh": "Spider bites in the spotlight",
+      "en": "Spider bites in the spotlight",
+      "summary_zh": "来源英文简讯：Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this",
+      "summary_en": "Publisher teaser: Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-21",
       "source": "Science",
@@ -111,8 +191,8 @@
       "date": "2026-12-21",
       "source": "Nature",
       "url": "https://www.nature.com/articles/d41586-026-04045-4",
-      "zh": "Artifical general intelligence is coming: taming it will require democratic reforms",
-      "en": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "zh": "Artificial general intelligence is coming: taming it will require democratic reforms",
+      "en": "Artificial general intelligence is coming: taming it will require democratic reforms",
       "summary_zh": "来源英文简讯：AI’s effect on societies is a cause for concern. But technologies can also",
       "summary_en": "Publisher teaser: AI’s effect on societies is a cause for concern. But technologies can also",
       "rss_preview": true
