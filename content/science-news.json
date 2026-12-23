@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-23T00:43:39.562158+08:00",
+  "checked_at": "2026-12-23T15:13:25.407195+08:00",
   "sources": {
     "Nature": {
       "ok": true,
@@ -20,11 +20,31 @@
     {
       "date": "2026-12-22",
       "source": "Science",
+      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+      "zh": "At world’s biggest AI conference, all eyes were on automated research",
+      "en": "At world’s biggest AI conference, all eyes were on automated research",
+      "summary_zh": "来源英文简讯：As “recursive self-improvement” in AI gains ground, researchers wonder whether other fields can",
+      "summary_en": "Publisher teaser: As “recursive self-improvement” in AI gains ground, researchers wonder whether other fields can",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Science",
       "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
       "zh": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
       "en": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
       "summary_zh": "来源英文简讯：Successive governments dropped the ball on vaccination, leaving millions unprotected",
       "summary_en": "Publisher teaser: Successive governments dropped the ball on vaccination, leaving millions unprotected",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
+      "zh": "Mysterious MERS cases in China are no cause for alarm, scientists say",
+      "en": "Mysterious MERS cases in China are no cause for alarm, scientists say",
+      "summary_zh": "来源英文简讯：Coronavirus circulating in the Middle East may have infected Chinese camels but",
+      "summary_en": "Publisher teaser: Coronavirus circulating in the Middle East may have infected Chinese camels but",
       "rss_preview": true
     },
     {
