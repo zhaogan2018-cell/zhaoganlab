@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-23T15:13:25.407195+08:00",
+  "checked_at": "2026-12-24T00:36:36.604152+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 60
+      "matching_items": 54
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,136 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04157-x",
+      "zh": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "en": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "summary_zh": "来源英文简讯：Yossi Matias says that academic systems will need to adapt",
+      "summary_en": "Publisher teaser: Yossi Matias says that academic systems will need to adapt",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04105-9",
+      "zh": "PubPeer to pay moderators as numbers of comments climb",
+      "en": "PubPeer to pay moderators as numbers of comments climb",
+      "summary_zh": "来源英文简讯：The peer-review site has undergone a revamp, including the addition of profiles for frequent users",
+      "summary_en": "Publisher teaser: The peer-review site has undergone a revamp, including the addition of profiles for frequent users",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04096-7",
+      "zh": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+      "en": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+      "summary_zh": "来源英文简讯：Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a",
+      "summary_en": "Publisher teaser: Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04093-w",
+      "zh": "Improving our historical record",
+      "en": "Improving our historical record",
+      "summary_zh": "来源英文简讯：Causal relationships.",
+      "summary_en": "Publisher teaser: Causal relationships.",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04021-y",
+      "zh": "Lost in the machine: what AI still can’t translate",
+      "en": "Lost in the machine: what AI still can’t translate",
+      "summary_zh": "来源英文简讯：Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans",
+      "summary_en": "Publisher teaser: Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03957-5",
+      "zh": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "en": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "summary_zh": "来源英文简讯：A rise in the number of hallucinated",
+      "summary_en": "Publisher teaser: A rise in the number of hallucinated",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03946-8",
+      "zh": "Robotic telesurgery brings surgical expertise across continents",
+      "en": "Robotic telesurgery brings surgical expertise across continents",
+      "summary_zh": "来源英文简讯：In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were",
+      "summary_en": "Publisher teaser: In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03943-x",
+      "zh": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+      "en": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+      "summary_zh": "来源英文简讯：Loss of myelin — the electrical insulator of the",
+      "summary_en": "Publisher teaser: Loss of myelin — the electrical insulator of the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03871-w",
+      "zh": "AI can use smartwatch signals to detect high blood pressure",
+      "en": "AI can use smartwatch signals to detect high blood pressure",
+      "summary_zh": "来源英文简讯：An artificial-intelligence system has been developed that can detect high blood pressure using light",
+      "summary_en": "Publisher teaser: An artificial-intelligence system has been developed that can detect high blood pressure using light",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03863-w",
+      "zh": "Poor outcomes in colon cancer when tissue and cell state change together",
+      "en": "Poor outcomes in colon cancer when tissue and cell state change together",
+      "summary_zh": "来源英文简讯：Features of the cell nucleus and tissue architecture have long predicted the",
+      "summary_en": "Publisher teaser: Features of the cell nucleus and tissue architecture have long predicted the",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03858-7",
+      "zh": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
+      "en": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
+      "summary_zh": "来源英文简讯：A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through",
+      "summary_en": "Publisher teaser: A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03609-8",
+      "zh": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "en": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "summary_zh": "来源英文简讯：Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found,",
+      "summary_en": "Publisher teaser: Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found,",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03321-7",
+      "zh": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+      "en": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+      "summary_zh": "来源英文简讯：Using reagents incorrectly wastes time and resources and can misdirect research.",
+      "summary_en": "Publisher teaser: Using reagents incorrectly wastes time and resources and can misdirect research.",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-22",
       "source": "Science",
