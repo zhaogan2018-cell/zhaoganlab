@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-24T15:49:41.202744+08:00",
-  "query": "(\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Cell\"[Journal] OR \"Nat Med\"[Journal] OR \"Nat Biotechnol\"[Journal] OR \"Nat Cell Biol\"[Journal] OR \"Nat Genet\"[Journal] OR \"Nat Immunol\"[Journal] OR \"Nat Microbiol\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Proc Natl Acad Sci U S A\"[Journal] OR \"Cell Res\"[Journal] OR \"Mol Cell\"[Journal] OR \"Dev Cell\"[Journal] OR \"Cell Stem Cell\"[Journal] OR \"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal] OR \"Nat Biomed Eng\"[Journal] OR \"Sci Transl Med\"[Journal] OR \"J Clin Invest\"[Journal] OR \"J Exp Med\"[Journal] OR \"Cell Metab\"[Journal] OR \"Cell Host Microbe\"[Journal] OR \"EMBO Mol Med\"[Journal] OR \"Signal Transduct Target Ther\"[Journal] OR \"Adv Sci (Weinh)\"[Journal] OR \"EBioMedicine\"[Journal] OR \"Am J Respir Crit Care Med\"[Journal] OR \"Eur Respir J\"[Journal] OR \"Lancet Respir Med\"[Journal] OR \"Am J Respir Cell Mol Biol\"[Journal] OR \"Thorax\"[Journal] OR \"Chest\"[Journal] OR \"Circulation\"[Journal] OR \"Circ Res\"[Journal] OR \"Cardiovasc Res\"[Journal] OR \"Nat Cardiovasc Res\"[Journal] OR \"Sci Immunol\"[Journal] OR \"Immunity\"[Journal] OR \"Cell Rep\"[Journal] OR \"JCI Insight\"[Journal]) AND (lung[Title/Abstract] OR pulmonary[Title/Abstract] OR alveolar[Title/Abstract]) AND (injur*[Title/Abstract] OR repair[Title/Abstract] OR fibros*[Title/Abstract] OR develop*[Title/Abstract] OR regenerat*[Title/Abstract] OR pneumonia[Title/Abstract] OR infection[Title/Abstract] OR epithel*[Title/Abstract] OR endothel*[Title/Abstract] OR vascular[Title/Abstract]) NOT (neoplasms[MeSH Terms] OR cancer[Title] OR tumor[Title] OR tumour[Title] OR carcinoma[Title] OR metastas*[Title]) AND (\"2026/10/01\"[Date - Publication] : \"2026/12/24\"[Date - Publication]) NOT (Review[Publication Type] OR Systematic Review[Publication Type] OR Meta-Analysis[Publication Type] OR Editorial[Publication Type] OR Comment[Publication Type])",
-  "search_count": 313,
+  "checked_at": "2026-12-25T00:29:07.103306+08:00",
+  "query": "(\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Cell\"[Journal] OR \"Nat Med\"[Journal] OR \"Nat Biotechnol\"[Journal] OR \"Nat Cell Biol\"[Journal] OR \"Nat Genet\"[Journal] OR \"Nat Immunol\"[Journal] OR \"Nat Microbiol\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Proc Natl Acad Sci U S A\"[Journal] OR \"Cell Res\"[Journal] OR \"Mol Cell\"[Journal] OR \"Dev Cell\"[Journal] OR \"Cell Stem Cell\"[Journal] OR \"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal] OR \"Nat Biomed Eng\"[Journal] OR \"Sci Transl Med\"[Journal] OR \"J Clin Invest\"[Journal] OR \"J Exp Med\"[Journal] OR \"Cell Metab\"[Journal] OR \"Cell Host Microbe\"[Journal] OR \"EMBO Mol Med\"[Journal] OR \"Signal Transduct Target Ther\"[Journal] OR \"Adv Sci (Weinh)\"[Journal] OR \"EBioMedicine\"[Journal] OR \"Am J Respir Crit Care Med\"[Journal] OR \"Eur Respir J\"[Journal] OR \"Lancet Respir Med\"[Journal] OR \"Am J Respir Cell Mol Biol\"[Journal] OR \"Thorax\"[Journal] OR \"Chest\"[Journal] OR \"Circulation\"[Journal] OR \"Circ Res\"[Journal] OR \"Cardiovasc Res\"[Journal] OR \"Nat Cardiovasc Res\"[Journal] OR \"Sci Immunol\"[Journal] OR \"Immunity\"[Journal] OR \"Cell Rep\"[Journal] OR \"JCI Insight\"[Journal]) AND (lung[Title/Abstract] OR pulmonary[Title/Abstract] OR alveolar[Title/Abstract]) AND (injur*[Title/Abstract] OR repair[Title/Abstract] OR fibros*[Title/Abstract] OR develop*[Title/Abstract] OR regenerat*[Title/Abstract] OR pneumonia[Title/Abstract] OR infection[Title/Abstract] OR epithel*[Title/Abstract] OR endothel*[Title/Abstract] OR vascular[Title/Abstract]) NOT (neoplasms[MeSH Terms] OR cancer[Title] OR tumor[Title] OR tumour[Title] OR carcinoma[Title] OR metastas*[Title]) AND (\"2026/10/01\"[Date - Publication] : \"2026/12/25\"[Date - Publication]) NOT (Review[Publication Type] OR Systematic Review[Publication Type] OR Meta-Analysis[Publication Type] OR Editorial[Publication Type] OR Comment[Publication Type])",
+  "search_count": 305,
   "items": [
     {
       "pmid": "43152960",
@@ -853,14 +853,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42997979/"
     },
     {
-      "pmid": "42993086",
-      "title": "The FOXF1 gene and the Developmental Origins of Pulmonary Arterial Hypertension: Time to embrace the heterogenous nature of genetic susceptibility?",
-      "journal": "American journal of respiratory and critical care medicine",
-      "date": "2026-11-06",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42993086/"
-    },
-    {
       "pmid": "42993069",
       "title": "Development and Validation of a Pre-COPD Score to Predict Incident COPD.",
       "journal": "American journal of respiratory and critical care medicine",
@@ -1077,14 +1069,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42934119/"
     },
     {
-      "pmid": "42931131",
-      "title": "Hyperpolarized 129Xe MRI membrane uptake associates with lung function changes in patients with idiopathic pulmonary fibrosis initiating antifibrotic therapy.",
-      "journal": "American journal of respiratory and critical care medicine",
-      "date": "2026-10-26",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42931131/"
-    },
-    {
       "pmid": "43073258",
       "title": "Gut epithelial aryl hydrocarbon receptor deficiency aggravates fungal dysbiosis-mediated neutrophilic allergic airway disease in mice.",
       "journal": "Nature communications",
@@ -1149,14 +1133,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42905856/"
     },
     {
-      "pmid": "42900504",
-      "title": "Endogenous Lipoid Pneumonia in Adult-Onset Still's Disease Necessitating Lung Transplantation.",
-      "journal": "American journal of respiratory and critical care medicine",
-      "date": "2026-10-20",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42900504/"
-    },
-    {
       "pmid": "42879475",
       "title": "The impact of modulator therapy on the Pseudomonas aeruginosa cystic fibrosis lung transcriptome.",
       "journal": "Proceedings of the National Academy of Sciences of the United States of America",
@@ -1213,14 +1189,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43020775/"
     },
     {
-      "pmid": "42885405",
-      "title": "Reply to Hirano: Are FVC and DLCO Thresholds Equally Calibrated to Pulmonary Fibrosis Progression?",
-      "journal": "American journal of respiratory and critical care medicine",
-      "date": "2026-10-15",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42885405/"
-    },
-    {
       "pmid": "42881179",
       "title": "Spatial transcriptomics unveils the in situ cellular and molecular hallmarks of the lung in fatal COVID-19.",
       "journal": "Nature communications",
@@ -1243,14 +1211,6 @@
       "date": "2026-10-15",
       "abstract": "Monocyte-to-macrophage differentiation is a central process that shapes immune responses across diverse contexts, yet how inflammatory cues engage metabolism to instruct monocyte fate commitment remains unclear. Here, using a CRISPR-based metabolic screen combined with monocyte-specific perturbations in bacterial lung infection, we identified lactate dehydrogenase A (LDHA) as a key metabolic regulator of monocyte commitment to the nitric oxide synthase 2 (NOS2)+ macrophage fate in vivo. LDHA-dependent cytosolic nicotinamide adenine dinucleotide (NAD+) regeneration enabled selective hypoxia-inducible factor 1-alpha (HIF1α) translation through its 5' untranslated region (UTR) and is associated with structural remodeling of this region. HIF1α then functioned as a downstream effector that promoted the NOS2+ macrophage fate. Granulocyte-macrophage colony-stimulating factor (GM-CSF) further acted as an upstream metabolic priming signal that enhanced LDHA-dependent HIF1α regulation and supported this differentiation process. Together, these findings suggest that metabolic redox state regulates monocyte fate commitment through selective mRNA translation coupled to RNA structural remodeling.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42880261/"
-    },
-    {
-      "pmid": "42879699",
-      "title": "Are FVC and DLCO Thresholds Equally Calibrated to Pulmonary Fibrosis Progression?",
-      "journal": "American journal of respiratory and critical care medicine",
-      "date": "2026-10-15",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42879699/"
     },
     {
       "pmid": "43099001",
@@ -1333,22 +1293,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42860037/"
     },
     {
-      "pmid": "42860051",
-      "title": "Serial multidomain six-minute walk assessment for dynamic risk prediction in idiopathic pulmonary fibrosis.",
-      "journal": "American journal of respiratory and critical care medicine",
-      "date": "2026-10-10",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42860051/"
-    },
-    {
-      "pmid": "42858161",
-      "title": "Rare Coding Variants in FOXF1 are Associated with Pulmonary Arterial Hypertension.",
-      "journal": "American journal of respiratory and critical care medicine",
-      "date": "2026-10-10",
-      "abstract": "Most patients with nonheritable forms of pulmonary arterial hypertension (PAH) lack identifiable pathogenic variants. Increasing evidence suggests that, in addition to high-impact predicted loss-of-function variants, rare missense coding variants may also contribute to disease pathogenesis. We identified ultra-rare missense variants in FOXF1 in two index cases with PAH. FOXF1 encodes a highly conserved transcription factor essential for lung vascular development. We sought to define the frequency of FOXF1 variants, characterize FOXF1 expression, and assess the functional relevance of FOXF1 alterations in PAH. Three independent international PAH cohorts were analyzed for predicted deleterious FOXF1 variants. FOXF1 expression was evaluated using bulk and single-cell RNA sequencing and immunofluorescence. Bioinformatic and chromatin-profiling approaches were used to identify potential downstream transcriptional targets, followed by promoter-reporter assays in vitro. Nine novel and one rare missense variants, one start-site variant, and one in-frame deletion in FOXF1 were identified across the three cohorts. FOXF1 expression was reduced in PAH lungs and localized predominantly to the endothelial cell compartment. Histopathological analysis revealed heterogeneous FOXF1 expression, with the lowest levels in phenotypically abnormal endothelial cells within complex vascular lesions. Single-cell analyses confirmed reduced endothelial FOXF1 expression in PAH, whereas broad FOXF1 downregulation across endothelial populations was not observed in other chronic lung diseases. Integration of CUT&Tag and ATAC-seq identified a canonical FOXF1-binding motif within the BMPR2 promoter. Promoter-reporter assays further supported FOXF1-dependent transcriptional regulation of BMPR2 and demonstrated reduced transcriptional activity of PAH-associated FOXF1 variants. Large-scale genomic and transcriptomic analyses support an association between FOXF1 dysregulation and PAH and identify BMPR2 as a potential downstream transcriptional target.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42858161/"
-    },
-    {
       "pmid": "42988814",
       "title": "Single-cell atlas of fetal immunity across lung, spleen, and umbilical cord blood in nonhuman primates.",
       "journal": "Nature communications",
@@ -1371,14 +1315,6 @@
       "date": "2026-10-09",
       "abstract": "Influenza A virus (IAV) infection during pregnancy is associated with stillbirth and preterm birth. We hypothesized that maternal IAV infection disrupts placental and fetal immune networks in ways that correlate with disease severity. Pregnant pigtail macaques were inoculated with IAV [A/California/07/2009 (H1N1)] and underwent delivery and fetal necropsy 5 days postinfection (N = 11), with comparison to uninfected controls (N = 16). Stillbirth occurred in 18% of infected pregnancies and in no controls. Although vertical transmission was not observed, low levels of viral RNA were detected in two placentas. Maternal infection was associated with induction of a type I interferon response in the placenta and altered innate and adaptive immune cell populations in the fetus. Maternal disease metrics (e.g., lung viral load and interferon-α) were rarely associated with placental immune perturbations but frequently linked to fetal immune cell populations (CD4+ and CD8+ T cells and monocyte subsets). Collectively, these data indicate that maternal IAV disease severity is associated with dysregulated fetal immunity.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42853914/"
-    },
-    {
-      "pmid": "42853668",
-      "title": "Oscillometry Detects Early Lung Injury and Predicts Future Abnormal Spirometry in World Trade Center Survivors.",
-      "journal": "American journal of respiratory and critical care medicine",
-      "date": "2026-10-09",
-      "abstract": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42853668/"
     },
     {
       "pmid": "42842668",
