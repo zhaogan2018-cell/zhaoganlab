@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-24T00:36:36.604152+08:00",
+  "checked_at": "2026-12-24T15:25:38.408079+08:00",
   "sources": {
     "Nature": {
       "ok": true,
-      "matching_items": 54
+      "matching_items": 52
     },
     "Science": {
       "ok": true,
@@ -17,6 +17,26 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-23",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+      "zh": "Outspoken virologist who defended pandemic measures says university fired her",
+      "en": "Outspoken virologist who defended pandemic measures says university fired her",
+      "summary_zh": "来源英文简讯：Angela Rasmussen, who has more than 500,000 followers on X, lost her job at",
+      "summary_en": "Publisher teaser: Angela Rasmussen, who has more than 500,000 followers on X, lost her job at",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04180-y",
+      "zh": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "en": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "summary_zh": "来源英文简讯：A trend of more high-altitude clouds at night in the",
+      "summary_en": "Publisher teaser: A trend of more high-altitude clouds at night in the",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-23",
       "source": "Nature",
