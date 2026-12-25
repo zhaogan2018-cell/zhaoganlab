@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-25T00:29:02.483149+08:00",
+  "checked_at": "2026-12-25T15:39:22.311297+08:00",
   "sources": {
     "Nature": {
       "ok": true,
@@ -17,6 +17,26 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-24",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+      "zh": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+      "en": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+      "summary_zh": "来源英文简讯：New fossils out of Argentina shed light on the origin of dinos",
+      "summary_en": "Publisher teaser: New fossils out of Argentina shed light on the origin of dinos",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "zh": "AI medical advice can turn dangerous when patients push back",
+      "en": "AI medical advice can turn dangerous when patients push back",
+      "summary_zh": "来源英文简讯：One model offered a suicidal “patient” a crisis line and gun choices—in the same",
+      "summary_en": "Publisher teaser: One model offered a suicidal “patient” a crisis line and gun choices—in the same",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-23",
       "source": "Science",

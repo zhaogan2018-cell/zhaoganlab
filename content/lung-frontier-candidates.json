@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-25T00:29:07.103306+08:00",
+  "checked_at": "2026-12-25T15:39:27.813540+08:00",
   "query": "(\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Cell\"[Journal] OR \"Nat Med\"[Journal] OR \"Nat Biotechnol\"[Journal] OR \"Nat Cell Biol\"[Journal] OR \"Nat Genet\"[Journal] OR \"Nat Immunol\"[Journal] OR \"Nat Microbiol\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Proc Natl Acad Sci U S A\"[Journal] OR \"Cell Res\"[Journal] OR \"Mol Cell\"[Journal] OR \"Dev Cell\"[Journal] OR \"Cell Stem Cell\"[Journal] OR \"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal] OR \"Nat Biomed Eng\"[Journal] OR \"Sci Transl Med\"[Journal] OR \"J Clin Invest\"[Journal] OR \"J Exp Med\"[Journal] OR \"Cell Metab\"[Journal] OR \"Cell Host Microbe\"[Journal] OR \"EMBO Mol Med\"[Journal] OR \"Signal Transduct Target Ther\"[Journal] OR \"Adv Sci (Weinh)\"[Journal] OR \"EBioMedicine\"[Journal] OR \"Am J Respir Crit Care Med\"[Journal] OR \"Eur Respir J\"[Journal] OR \"Lancet Respir Med\"[Journal] OR \"Am J Respir Cell Mol Biol\"[Journal] OR \"Thorax\"[Journal] OR \"Chest\"[Journal] OR \"Circulation\"[Journal] OR \"Circ Res\"[Journal] OR \"Cardiovasc Res\"[Journal] OR \"Nat Cardiovasc Res\"[Journal] OR \"Sci Immunol\"[Journal] OR \"Immunity\"[Journal] OR \"Cell Rep\"[Journal] OR \"JCI Insight\"[Journal]) AND (lung[Title/Abstract] OR pulmonary[Title/Abstract] OR alveolar[Title/Abstract]) AND (injur*[Title/Abstract] OR repair[Title/Abstract] OR fibros*[Title/Abstract] OR develop*[Title/Abstract] OR regenerat*[Title/Abstract] OR pneumonia[Title/Abstract] OR infection[Title/Abstract] OR epithel*[Title/Abstract] OR endothel*[Title/Abstract] OR vascular[Title/Abstract]) NOT (neoplasms[MeSH Terms] OR cancer[Title] OR tumor[Title] OR tumour[Title] OR carcinoma[Title] OR metastas*[Title]) AND (\"2026/10/01\"[Date - Publication] : \"2026/12/25\"[Date - Publication]) NOT (Review[Publication Type] OR Systematic Review[Publication Type] OR Meta-Analysis[Publication Type] OR Editorial[Publication Type] OR Comment[Publication Type])",
-  "search_count": 305,
+  "search_count": 306,
   "items": [
     {
       "pmid": "43152960",
@@ -19,6 +19,22 @@
       "date": "2026-12-18",
       "abstract": "Our study identified 2'-fluoro-5-methyl-beta-D-arabinofuranosyluracil (compound 2a) as a potent inhibitor of monkeypox virus (MPXV) replication, exhibiting an EC50 of 0.42 µM and no significant cytotoxicity (CC50 ≥ 100 µM). Mechanistic studies demonstrated that the phosphorylated form of 2a (2a-TP) competes with deoxynucleoside triphosphates (dNTPs) for incorporation into viral DNA, effectively inhibiting viral DNA synthesis. Cryoelectron microscopy analysis of the MPXV DNA polymerase complex with 2a-TP provided a structural basis for its inhibitory mechanism, highlighting its specificity as an antiviral agent. Notably, 2a demonstrated broad-spectrum activity against orthopoxviruses and exhibited robust efficacy in postexposure MPXV-infected mouse models, including under a delayed-treatment regimen initiated at 3 days postinfection, leading to improved survival, reduced pulmonary viral loads, and alleviated lung pathology. Additionally, the lipophilic prodrug 4f of 2a displayed a favorable and distinct resistance profile against drug-resistant strains of vaccinia virus. Taken together, the robust in vivo efficacy of 2a, along with its favorable pharmacokinetic properties and acceptable safety profile, supports its further development as a therapeutic candidate against MPXV and potentially other orthopoxviruses.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210961/"
+    },
+    {
+      "pmid": "43239786",
+      "title": "A periplasmic ferrous iron-sensing module contributes to infection-associated virulence modulation in Pseudomonas aeruginosa.",
+      "journal": "Cell reports",
+      "date": "2026-12-24",
+      "abstract": "Iron competition is a key host-pathogen interface shaping bacterial pathogenicity, yet how extracytoplasmic iron sensing remodels bacterial infection programs remains incompletely defined. Here, we characterize the conserved bqs operon in Pseudomonas aeruginosa as a ferrous iron-responsive module coupling periplasmic Fe2+ sensing to iron homeostasis and virulence regulation. The uncharacterized periplasmic BqsP and BqsQ form a stable Fe2+-preferring heterodimer. Upon Fe2+ binding, BqsPQ interacts with the sensory domain of membrane-anchored histidine kinase BqsS, shifting BqsS toward kinase activity and activating the downstream BqsRS two-component system. Proteomic and DAP-seq analyses reveal Fe2+-dependent BqsRS activation drives remodeling of transcriptional programs governing iron acquisition, quorum sensing, and motility. Consistently, loss of bqsPQ or bqsRS alters in vitro biofilm-associated phenotypes and diminishes bacterial persistence in a mouse pulmonary infection model. Together, these findings establish BqsPQ as an auxiliary regulator of BqsRS, linking fluctuating iron availability to virulence modulation in P. aeruginosa.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239786/"
+    },
+    {
+      "pmid": "43019392",
+      "title": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak.",
+      "journal": "Science (New York, N.Y.)",
+      "date": "2026-11-12",
+      "abstract": "In 2026, a hantavirus pulmonary syndrome (HPS) outbreak caused by Andes virus (ANDV) occurred on a cruise ship. Analyses revealed an unexpected relationship to an outbreak in Argentina in 2018. Retrospective investigation clarified that the 2018 outbreak could involve person-to-person transmission and that a common ANDV lineage spanned HPS cases from 2018 to 2025 in a geographically defined area in northern Patagonia, without widespread community transmission of ANDV. Route reconstruction for the index cases in the cruise ship outbreak identified geographically plausible exposures to viruses of this lineage in Argentina, but their timing was inconsistent with the expected ANDV incubation period. The infection source for the cruise ship outbreak cannot be resolved with current information, highlighting the need to expand viral surveillance in the ANDV endemic region.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43019392/"
     },
     {
       "pmid": "43233277",
@@ -755,14 +771,6 @@
       "date": "2026-11-13",
       "abstract": "Preterm birth is associated with lifelong respiratory sequelae, yet our understanding of lung function trajectories across the lifespan remains limited. We aimed to identify patterns of spirometry development from childhood to early adulthood in survivors of very preterm birth using novel data-driven methods. In this longitudinal study, 116 individuals born ≤32 weeks' gestation and 39 term-born controls underwent spirometry testing at up to four timepoints between 4-23 years of age. Patterns (trajectories) of forced expiratory volume in 1 s (FEV1), forced vital capacity (FVC) and FEV1/FVC z-scores were derived using group-based trajectory modelling. Risk factors for declining trajectories were assessed using regression analysis. Preterm participants followed distinct trajectories including low-declining FEV1 and very-low-declining FEV1/FVC patterns. Term controls remained stable. Trajectory prevalence estimates require caution due to non-random attrition. Higher gestational age (OR 0.70, 95% CI 0.54 to 0.89) and early-childhood FEV1 (OR 0.03, 95% CI 0.00 to 0.17) protected against low-declining FEV1, while asthma diagnosis (OR 5.55, 95% CI 1.51 to 27.4) and chest CT abnormalities increased risk. For FEV1/FVC decline, higher early-childhood FEV1 was protective (OR 0.39, 95% CI 0.19 to 0.68), while bronchodilator responsiveness (OR 7.65, 95% CI 2.58 to 26.7), asthma diagnosis (OR 2.59, 95% CI 1.02 to 6.96) and CT abnormalities increased risk. A substantial proportion of very preterm survivors demonstrate progressive airway obstruction between early childhood and young adulthood, highlighting preterm birth as a significant risk factor for early onset chronic obstructive pulmonary disease. Early lung function screening and identifying modifiable risk factors may provide opportunities for intervention before clinically significant airway obstruction develops.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42009575/"
-    },
-    {
-      "pmid": "43019392",
-      "title": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak.",
-      "journal": "Science (New York, N.Y.)",
-      "date": "2026-11-12",
-      "abstract": "In 2026, a hantavirus pulmonary syndrome (HPS) outbreak caused by Andes virus (ANDV) occurred on a cruise ship. Analyses revealed an unexpected relationship to an outbreak in Argentina in 2018. Retrospective investigation clarified the 2018 outbreak could involve person-to-person transmission and a common ANDV lineage spanned HPS cases from 2018 to 2025 in a geographically defined area in northern Patagonia, without widespread community transmission of ANDV. Route reconstruction for the index cases in the cruise ship outbreak identified geographically plausible exposures to viruses of this lineage in Argentina, but their timing was inconsistent with the expected ANDV incubation period. The infection source for the cruise ship outbreak cannot be resolved with current information, highlighting the need to expand viral surveillance in the ANDV endemic region.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43019392/"
     },
     {
       "pmid": "43014670",
