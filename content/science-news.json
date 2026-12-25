@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-25T15:39:22.311297+08:00",
+  "checked_at": "2026-12-26T00:34:05.533041+08:00",
   "sources": {
     "Nature": {
-      "ok": true,
-      "matching_items": 52
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
     },
     "Science": {
       "ok": true,
