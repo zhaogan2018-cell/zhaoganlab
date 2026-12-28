@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-28T16:04:49.178606+08:00",
+  "checked_at": "2026-12-29T03:59:38.888046+08:00",
   "sources": {
     "Nature": {
       "ok": false,
@@ -17,6 +17,36 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-28",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "zh": "Springer Nature websites offline for days after cyberattack",
+      "en": "Springer Nature websites offline for days after cyberattack",
+      "summary_zh": "来源英文简讯：Minimal information offered about protracted outage raises questions and frustration",
+      "summary_en": "Publisher teaser: Minimal information offered about protracted outage raises questions and frustration",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-28",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+      "zh": "The most compelling Science News stories of 2026—as picked by our editors",
+      "en": "The most compelling Science News stories of 2026—as picked by our editors",
+      "summary_zh": "来源英文简讯：From deepfakes to ancient dogs, these are the articles that stuck with",
+      "summary_en": "Publisher teaser: From deepfakes to ancient dogs, these are the articles that stuck with",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-28",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+      "zh": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+      "en": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+      "summary_zh": "来源英文简讯：As major lakes dry up, scientists worry about the region’s ecosystems",
+      "summary_en": "Publisher teaser: As major lakes dry up, scientists worry about the region’s ecosystems",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-24",
       "source": "Science",
