@@ -173,10 +173,10 @@
     "description_en": "Filter by disease, developmental stage, species and assay.",
     "checked": "2026-11-08",
     "last_checked": "2026-12-29",
-    "http_status": 200,
+    "http_status": 503,
     "active": true,
     "consecutive_failures": 0,
-    "health": "reachable",
+    "health": "unreachable",
     "resolved_url": "https://www.lungmap.net/explore-data/visualize-data/"
   },
   {
