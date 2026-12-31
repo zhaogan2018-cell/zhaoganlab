@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "checked_at": "2026-12-31T03:55:21.258030+08:00",
+  "checked_at": "2026-12-31T15:56:54.102856+08:00",
   "sources": {
     "Nature": {
       "ok": true,
@@ -17,6 +17,26 @@
   },
   "summary_mode": "rss_preview",
   "items": [
+    {
+      "date": "2026-12-30",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders",
+      "zh": "NSF must pause closing social sciences unit, judge orders",
+      "en": "NSF must pause closing social sciences unit, judge orders",
+      "summary_zh": "来源英文简讯：The Social, Behavioral and Economic Sciences Directorate, which funds the majority of social science research",
+      "summary_en": "Publisher teaser: The Social, Behavioral and Economic Sciences Directorate, which funds the majority of social science research",
+      "rss_preview": true
+    },
+    {
+      "date": "2026-12-30",
+      "source": "Science",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "zh": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "en": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary_zh": "来源英文简讯：Deluge of ambiguous study errors found by AI could overwhelm the",
+      "summary_en": "Publisher teaser: Deluge of ambiguous study errors found by AI could overwhelm the",
+      "rss_preview": true
+    },
     {
       "date": "2026-12-29",
       "source": "Science",
