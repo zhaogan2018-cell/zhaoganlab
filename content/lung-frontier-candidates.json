@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
-  "checked_at": "2027-01-02T01:22:13.218499+08:00",
+  "checked_at": "2027-01-02T15:43:40.977511+08:00",
   "query": "(\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Cell\"[Journal] OR \"Nat Med\"[Journal] OR \"Nat Biotechnol\"[Journal] OR \"Nat Cell Biol\"[Journal] OR \"Nat Genet\"[Journal] OR \"Nat Immunol\"[Journal] OR \"Nat Microbiol\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Proc Natl Acad Sci U S A\"[Journal] OR \"Cell Res\"[Journal] OR \"Mol Cell\"[Journal] OR \"Dev Cell\"[Journal] OR \"Cell Stem Cell\"[Journal] OR \"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal] OR \"Nat Biomed Eng\"[Journal] OR \"Sci Transl Med\"[Journal] OR \"J Clin Invest\"[Journal] OR \"J Exp Med\"[Journal] OR \"Cell Metab\"[Journal] OR \"Cell Host Microbe\"[Journal] OR \"EMBO Mol Med\"[Journal] OR \"Signal Transduct Target Ther\"[Journal] OR \"Adv Sci (Weinh)\"[Journal] OR \"EBioMedicine\"[Journal] OR \"Am J Respir Crit Care Med\"[Journal] OR \"Eur Respir J\"[Journal] OR \"Lancet Respir Med\"[Journal] OR \"Am J Respir Cell Mol Biol\"[Journal] OR \"Thorax\"[Journal] OR \"Chest\"[Journal] OR \"Circulation\"[Journal] OR \"Circ Res\"[Journal] OR \"Cardiovasc Res\"[Journal] OR \"Nat Cardiovasc Res\"[Journal] OR \"Sci Immunol\"[Journal] OR \"Immunity\"[Journal] OR \"Cell Rep\"[Journal] OR \"JCI Insight\"[Journal]) AND (lung[Title/Abstract] OR pulmonary[Title/Abstract] OR alveolar[Title/Abstract]) AND (injur*[Title/Abstract] OR repair[Title/Abstract] OR fibros*[Title/Abstract] OR develop*[Title/Abstract] OR regenerat*[Title/Abstract] OR pneumonia[Title/Abstract] OR infection[Title/Abstract] OR epithel*[Title/Abstract] OR endothel*[Title/Abstract] OR vascular[Title/Abstract]) NOT (neoplasms[MeSH Terms] OR cancer[Title] OR tumor[Title] OR tumour[Title] OR carcinoma[Title] OR metastas*[Title]) AND (\"2026/11/01\"[Date - Publication] : \"2027/01/02\"[Date - Publication]) NOT (Review[Publication Type] OR Systematic Review[Publication Type] OR Meta-Analysis[Publication Type] OR Editorial[Publication Type] OR Comment[Publication Type])",
-  "search_count": 235,
+  "search_count": 236,
   "items": [
     {
       "pmid": "43152960",
@@ -19,6 +19,14 @@
       "date": "2026-12-29",
       "abstract": "Memory B cells (MBCs) are crucial for durable humoral immunity against sarbecoviruses, yet the characteristics of long-lived MBCs recruited for generating broadly neutralizing antibodies (bnAbs) remain elusive. We investigated MBC recall responses in SARS-CoV-1 survivors who subsequently received SARS-CoV-2 vaccination and experienced breakthrough infection. Despite prolonged immune imprinting from SARS-CoV-1, single-cell analysis revealed that MBCs persisting for two decades could adopt distinct response trajectories upon SARS-CoV-2 exposure, generating cross-clade bnAbs against diverse sarbecoviruses, including pangolin- and bat-derived strains. These bnAbs targeted multiple discontinuous conformational epitopes conserved across pan-sarbecoviruses. Notably, an ultrapotent IGHV2-26 bnAb, derived from the BACH2+ MBC, recognized a cryptic epitope distal to the receptor-binding motif and conferred protection against lung infections by pathogenic SARS-CoV-1 and SARS-CoV-2 in vivo. Our findings define the transcriptomic signatures of long-lived MBCs for broadly reactive immunity and elucidate the structural basis of epitopes that elicit cross-clade bnAbs, providing key insights into pan-sarbecovirus vaccine design and bnAb-based therapeutics.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43253378/"
+    },
+    {
+      "pmid": "43265471",
+      "title": "IFN-γ drives ZBP1-dependent death of alveolar macrophages during influenza infection.",
+      "journal": "Science advances",
+      "date": "2027-01-01",
+      "abstract": "Tissue-resident macrophages (TRMs) are vital for tissue homeostasis, serve as the first line of host defense, and support tissue repair after damage. Alveolar macrophages (AMs), a specialized TRM population in the lung, play a crucial role in lung function by clearing respiratory pathogens and initiating immune responses. Infection with commonly circulating respiratory viruses, including influenza A virus (IAV), results in depletion of the AM pool, although the underlying mechanisms remain elusive. Here, we demonstrate that several IAV strains infect AMs, causing inflammatory cell death with features of both apoptosis and pyroptosis. We identified the innate sensor Z-DNA binding protein 1 (ZBP1) as a critical mediator of AM death, as its deletion restores AM survival. Interferon-γ (IFN-γ), but not IFN-α/β, produced by host lymphocytes, is crucial for ZBP1 induction and ZBP1-mediated AM death in vivo. Blocking IFN-γ signaling and AM death reduced morbidity during primary influenza infection and mitigated secondary bacterial infections. Thus, therapies that prevent AM death may offer a novel strategy to ameliorate severe respiratory infections.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265471/"
     },
     {
       "pmid": "43098161",
